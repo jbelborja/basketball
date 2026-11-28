@@ -13,13 +13,13 @@
     .font-sports { font-family: 'Oswald', sans-serif; }
   </style>
 </head>
-<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-orange-500 selection:text-white">
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-purple-500 selection:text-white">
 
   <!-- TOP BAR: Match ticker / Announcement -->
   <div class="bg-slate-950 border-b border-slate-800 text-xs py-2 px-4">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-3">
-        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-orange-500/20 text-orange-400 border border-orange-500/30">
+        <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-purple-500/20 text-purple-400 border border-purple-500/30">
           {{ upper .Site.Data.club.name }}
         </span>
         {{ $lastFinished := index (where .Site.Data.games "status" "Finalizado") 0 }}
@@ -33,12 +33,12 @@
       <div class="flex items-center gap-4 text-slate-400">
         {{ $nextUp := index (where .Site.Data.games "status" "Próximo") 0 }}
         {{ if $nextUp }}
-        <span class="hover:text-orange-400 transition flex items-center gap-1 font-semibold">
-          Próximo partido: {{ $nextUp.date }} ({{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.home_slug "name" $nextUp.home "class" "") }} vs {{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.away_slug "name" $nextUp.away "class" "") }}). <a href="{{ (printf "games/%s/" $nextUp.slug) | relURL }}" class="text-orange-400">Ficha →</a>
+        <span class="hover:text-purple-400 transition flex items-center gap-1 font-semibold">
+          Próximo partido: {{ $nextUp.date }} ({{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.home_slug "name" $nextUp.home "class" "") }} vs {{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.away_slug "name" $nextUp.away "class" "") }}). <a href="{{ (printf "games/%s/" $nextUp.slug) | relURL }}" class="text-purple-400">Ficha →</a>
         </span>
         {{ else }}
-        <a href="{{ "games/" | relURL }}" class="hover:text-orange-400 transition flex items-center gap-1 font-semibold">
-          Ver Calendario Completo <span class="text-orange-400">→</span>
+        <a href="{{ "games/" | relURL }}" class="hover:text-purple-400 transition flex items-center gap-1 font-semibold">
+          Ver Calendario Completo <span class="text-purple-400">→</span>
         </a>
         {{ end }}
       </div>
@@ -53,34 +53,34 @@
         <!-- Brand Logo & Title -->
         <a href="{{ "" | relURL }}" class="flex items-center gap-3 group flex-shrink-0 whitespace-nowrap">
           <div class="relative flex-shrink-0">
-            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-12 w-12 rounded-full object-cover ring-2 ring-orange-500 ring-offset-2 ring-offset-slate-900 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-orange-500/20"/>
-            <span class="absolute -bottom-1 -right-1 bg-orange-500 text-[9px] font-extrabold px-1.5 py-0.2 rounded text-white font-sports uppercase tracking-wider">CB</span>
+            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-12 w-12 rounded-full object-cover ring-2 ring-purple-500 ring-offset-2 ring-offset-slate-900 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-purple-500/20"/>
+            <span class="absolute -bottom-1 -right-1 bg-purple-500 text-[9px] font-extrabold px-1.5 py-0.2 rounded text-white font-sports uppercase tracking-wider">CB</span>
           </div>
           <div>
-            <div class="font-sports text-lg sm:text-2xl font-bold tracking-wider uppercase text-white group-hover:text-orange-400 transition">
+            <div class="font-sports text-lg sm:text-2xl font-bold tracking-wider uppercase text-white group-hover:text-purple-400 transition">
               {{ upper .Site.Data.club.name }}
             </div>
-            <div class="text-[11px] font-semibold tracking-widest uppercase text-slate-400">
-              Pasión · Esfuerzo · Victoria
+            <div class="text-[11px] font-semibold tracking-widest uppercase text-purple-300">
+              #ColmeWin · Pasión por el baloncesto
             </div>
           </div>
         </a>
 
         <!-- Desktop Menu Links -->
         <nav class="hidden xl:flex items-center gap-1 xl:gap-2">
-          <a href="{{ "" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if eq .RelPermalink "/" }}text-orange-400 bg-slate-800/60 font-bold{{ end }}">
+          <a href="{{ "" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if eq .RelPermalink "/" }}text-purple-400 bg-slate-800/60 font-bold{{ end }}">
             Inicio
           </a>
-          <a href="{{ "games/" | relURL }}" class="nav-calendar-link px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/games" }}text-orange-400 bg-slate-800/60 font-bold{{ end }}">
+          <a href="{{ "games/" | relURL }}" class="nav-calendar-link px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/games" }}text-purple-400 bg-slate-800/60 font-bold{{ end }}">
             Calendario
           </a>
-          <a href="{{ "classification/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/classification" }}text-orange-400 bg-slate-800/60 font-bold{{ end }}">
+          <a href="{{ "classification/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/classification" }}text-purple-400 bg-slate-800/60 font-bold{{ end }}">
             Clasificación
           </a>
-          <a href="{{ "teams/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/teams" }}text-orange-400 bg-slate-800/60 font-bold{{ end }}">
+          <a href="{{ "teams/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/teams" }}text-purple-400 bg-slate-800/60 font-bold{{ end }}">
             Equipos
           </a>
-          <a href="{{ "venues/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/venues" }}text-orange-400 bg-slate-800/60 font-bold{{ end }}">
+          <a href="{{ "venues/" | relURL }}" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 transition {{ if in .RelPermalink "/venues" }}text-purple-400 bg-slate-800/60 font-bold{{ end }}">
             Pabellones
           </a>
         </nav>
@@ -88,7 +88,7 @@
         <!-- Right Filters & Category Selects -->
         <div class="hidden xl:flex items-center gap-3">
           <div class="flex items-center gap-1.5 bg-slate-800/70 p-1 rounded-xl border border-slate-700/60 text-xs">
-            <select id="filter-team" class="bg-slate-900 border-0 rounded-lg text-slate-200 py-1 px-2.5 font-medium focus:ring-1 focus:ring-orange-500 cursor-pointer capitalize">
+            <select id="filter-team" class="bg-slate-900 border-0 rounded-lg text-slate-200 py-1 px-2.5 font-medium focus:ring-1 focus:ring-purple-500 cursor-pointer capitalize">
               <option value="all">Todos los Equipos</option>
               {{ $uniqueTeams := slice }}
               {{ range .Site.Data.teams }}
@@ -102,7 +102,7 @@
             </select>
           </div>
 
-          <a href="{{ "games/" | relURL }}" class="nav-calendar-link inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-xl shadow-lg shadow-orange-500/25 transition-all transform hover:-translate-y-0.5">
+          <a href="{{ "games/" | relURL }}" class="nav-calendar-link inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-amber-500 hover:from-purple-600 hover:to-amber-600 text-white font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-xl shadow-lg shadow-purple-500/25 transition-all transform hover:-translate-y-0.5">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
             Calendario
           </a>
@@ -134,7 +134,7 @@
       <!-- Mobile Filters -->
       <div class="pt-3 mt-1 border-t border-slate-800 space-y-2">
         <p class="px-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">Filtrar por</p>
-        <select id="filter-team-mobile" class="w-full bg-slate-800 border border-slate-700 rounded-xl text-slate-200 py-2 px-3 text-sm font-medium focus:ring-1 focus:ring-orange-500 cursor-pointer capitalize">
+        <select id="filter-team-mobile" class="w-full bg-slate-800 border border-slate-700 rounded-xl text-slate-200 py-2 px-3 text-sm font-medium focus:ring-1 focus:ring-purple-500 cursor-pointer capitalize">
           <option value="all">Todos los Equipos</option>
           {{ $uniqueTeamsMobile := slice }}
           {{ range .Site.Data.teams }}
@@ -163,7 +163,7 @@
         <!-- Club Info -->
         <div class="md:col-span-1">
           <div class="flex items-center gap-3 mb-4">
-            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-10 w-10 rounded-full object-cover ring-2 ring-orange-500"/>
+            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-10 w-10 rounded-full object-cover ring-2 ring-purple-500"/>
             <span class="font-sports text-xl text-white font-bold tracking-wider">{{ upper .Site.Data.club.name }}</span>
           </div>
           <p class="text-sm text-slate-400 leading-relaxed mb-4">
@@ -175,10 +175,10 @@
         <div>
           <h4 class="font-sports text-white text-base tracking-wider uppercase mb-4">Competición</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="{{ "games/" | relURL }}" class="nav-calendar-link hover:text-orange-400 transition">Calendario Completo</a></li>
-            <li><a href="{{ "classification/" | relURL }}" class="hover:text-orange-400 transition">Tabla de Clasificación</a></li>
-            <li><a href="{{ "teams/" | relURL }}" class="hover:text-orange-400 transition">Equipos del Club</a></li>
-            <li><a href="{{ "venues/" | relURL }}" class="hover:text-orange-400 transition">Pabellones e Instalaciones</a></li>
+            <li><a href="{{ "games/" | relURL }}" class="nav-calendar-link hover:text-purple-400 transition">Calendario Completo</a></li>
+            <li><a href="{{ "classification/" | relURL }}" class="hover:text-purple-400 transition">Tabla de Clasificación</a></li>
+            <li><a href="{{ "teams/" | relURL }}" class="hover:text-purple-400 transition">Equipos del Club</a></li>
+            <li><a href="{{ "venues/" | relURL }}" class="hover:text-purple-400 transition">Pabellones e Instalaciones</a></li>
           </ul>
         </div>
 
@@ -187,13 +187,13 @@
           <h4 class="font-sports text-white text-base tracking-wider uppercase mb-4">Instalaciones</h4>
           <ul class="space-y-2 text-sm text-slate-400">
             <li class="flex items-start gap-2">
-              <span class="text-orange-400 font-bold">📍</span> Pabellón Juan Antonio Samaranch
+              <span class="text-purple-400 font-bold">📍</span> Pabellón Juan Antonio Samaranch
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-orange-400 font-bold">🏠</span> {{ .Site.Data.club.venue_address }}
+              <span class="text-purple-400 font-bold">🏠</span> {{ .Site.Data.club.venue_address }}
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-orange-400 font-bold">🏀</span> Sáb - Dom: Jornadas de Liga
+              <span class="text-purple-400 font-bold">🏀</span> Sáb - Dom: Jornadas de Liga
             </li>
           </ul>
         </div>
@@ -312,10 +312,10 @@
       function syncStatusButtons(val) {
         document.querySelectorAll('[data-status-btn]').forEach(b => {
           if (b.getAttribute('data-status-btn') === val) {
-            b.classList.add('bg-orange-500', 'text-white');
+            b.classList.add('bg-purple-500', 'text-white');
             b.classList.remove('text-slate-400', 'hover:text-white');
           } else {
-            b.classList.remove('bg-orange-500', 'text-white');
+            b.classList.remove('bg-purple-500', 'text-white');
             b.classList.add('text-slate-400', 'hover:text-white');
           }
         });

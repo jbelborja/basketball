@@ -7,12 +7,12 @@
     <span>/</span>
     <a href="{{ "players/" | relURL }}" class="hover:text-white transition">Jugadores</a>
     <span>/</span>
-    <span class="text-orange-400">{{ .Title }}</span>
+    <span class="text-purple-400">{{ .Title }}</span>
   </nav>
 
   <!-- PLAYER HERO CARD -->
   <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 border border-slate-800 shadow-2xl">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(249,115,22,0.1),transparent_50%)] pointer-events-none"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(147,51,234,0.12),transparent_50%)] pointer-events-none"></div>
 
     <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center p-6 sm:p-10">
       
@@ -23,7 +23,7 @@
           <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
           
           <!-- Jersey Number Pill -->
-          <div class="absolute top-4 right-4 bg-orange-500 text-white font-sports text-3xl font-bold w-14 h-14 rounded-2xl flex items-center justify-center shadow-xl shadow-orange-500/50">
+          <div class="absolute top-4 right-4 bg-purple-500 text-white font-sports text-3xl font-bold w-14 h-14 rounded-2xl flex items-center justify-center shadow-xl shadow-purple-500/50">
             #{{ .Params.number | default 5 }}
           </div>
           
@@ -40,7 +40,7 @@
       <div class="md:col-span-7 space-y-6">
         <div>
           <div class="flex items-center gap-2 mb-2">
-            <a href="{{ (printf "teams/%s/" (.Params.team_slug | default (.Params.team | urlize))) | relURL }}" class="text-xs font-bold uppercase tracking-wider text-orange-400 hover:underline">
+            <a href="{{ (printf "teams/%s/" (.Params.team_slug | default (.Params.team | urlize))) | relURL }}" class="text-xs font-bold uppercase tracking-wider text-purple-400 hover:underline">
               {{ .Params.team }}
             </a>
             <span class="text-slate-600">·</span>
@@ -74,7 +74,7 @@
           <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-3">Promedios Temporada 2026/27</span>
           <div class="grid grid-cols-4 gap-3 text-center">
             <div class="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl">
-              <span class="font-sports text-2xl sm:text-3xl font-bold text-orange-400 block">{{ .Params.ppg | default "18.5" }}</span>
+              <span class="font-sports text-2xl sm:text-3xl font-bold text-purple-400 block">{{ .Params.ppg | default "18.5" }}</span>
               <span class="text-[10px] uppercase font-bold text-slate-400 mt-1 block">PUNTOS</span>
             </div>
             <div class="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl">
@@ -100,7 +100,7 @@
   <!-- PLAYER BIO / TRAYECTORIA -->
   <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6">
     <div class="border-b border-slate-800 pb-4">
-      <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Perfil Técnico</span>
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Perfil Técnico</span>
       <h3 class="font-sports text-3xl text-white font-bold uppercase tracking-tight">Trayectoria y Estilo de Juego</h3>
     </div>
 
@@ -118,7 +118,7 @@
               <th class="py-3 px-4">Fecha</th>
               <th class="py-3 px-4">Rival</th>
               <th class="py-3 px-3 text-center">MIN</th>
-              <th class="py-3 px-3 text-center text-orange-400 font-bold">PTS</th>
+              <th class="py-3 px-3 text-center text-purple-400 font-bold">PTS</th>
               <th class="py-3 px-3 text-center">REB</th>
               <th class="py-3 px-3 text-center">AST</th>
               <th class="py-3 px-4 text-center">Resultado</th>
@@ -141,7 +141,7 @@
                 {{ end }}
               </td>
               <td class="py-3 px-3 text-center text-slate-400">-</td>
-              <td class="py-3 px-3 text-center font-sports text-sm font-bold text-orange-400">{{ if .home_score }}{{ .home_score }} - {{ .away_score }}{{ else }}VS{{ end }}</td>
+              <td class="py-3 px-3 text-center font-sports text-sm font-bold text-purple-400">{{ if .home_score }}{{ .home_score }} - {{ .away_score }}{{ else }}VS{{ end }}</td>
               <td class="py-3 px-3 text-center text-slate-300">-</td>
               <td class="py-3 px-3 text-center text-slate-300">-</td>
               <td class="py-3 px-4 text-center"><span class="px-2 py-0.5 rounded text-[10px] font-bold {{ if eq .status "Finalizado" }}bg-emerald-500/20 text-emerald-400{{ else }}bg-blue-500/20 text-blue-400{{ end }}">{{ .status }}</span></td>
@@ -157,7 +157,7 @@
     </div>
 
     <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-      <a href="{{ "players/" | relURL }}" class="text-orange-400 hover:text-orange-300 font-semibold transition">← Volver a la lista de jugadores</a>
+      <a href="{{ "players/" | relURL }}" class="text-purple-400 hover:text-purple-300 font-semibold transition">← Volver a la lista de jugadores</a>
       <a href="{{ (printf "teams/%s/" (.Params.team_slug | default (.Params.team | urlize))) | relURL }}" class="text-slate-400 hover:text-white transition">Ver plantilla de {{ .Params.team }} →</a>
     </div>
   </div>

@@ -4,7 +4,7 @@
   <!-- HEADER -->
   <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-6">
     <div>
-      <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Cantera y Primer Equipo</span>
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Cantera y Primer Equipo</span>
       <h1 class="font-sports text-3xl sm:text-5xl text-white font-bold uppercase tracking-tight">Nuestros Equipos</h1>
       <p class="text-slate-400 text-sm mt-1">Conoce todas las secciones que defienden los colores del club en las competiciones federadas.</p>
     </div>
@@ -19,10 +19,10 @@
       <div>
         <!-- Crest Header -->
         <div class="relative bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 p-8 flex justify-center items-center border-b border-slate-800/80">
-          <div class="absolute inset-0 bg-orange-500/5 group-hover:bg-orange-500/10 transition"></div>
-          <img src="{{ .logo | relURL }}" alt="{{ .name }}" class="w-32 h-32 rounded-full object-cover ring-4 ring-slate-800 group-hover:scale-105 group-hover:ring-orange-500/50 transition-all duration-300 shadow-2xl"/>
+          <div class="absolute inset-0 bg-purple-500/5 group-hover:bg-purple-500/10 transition"></div>
+          <img src="{{ .logo | relURL }}" alt="{{ .name }}" class="w-32 h-32 rounded-full object-cover ring-4 ring-slate-800 group-hover:scale-105 group-hover:ring-purple-500/50 transition-all duration-300 shadow-2xl"/>
           
-          <span class="absolute top-4 right-4 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-950 text-orange-400 border border-slate-800 shadow">
+          <span class="absolute top-4 right-4 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-950 text-purple-400 border border-slate-800 shadow">
             {{ .category }}
           </span>
         </div>
@@ -30,7 +30,7 @@
         <!-- Team Info Body -->
         <div class="p-6 space-y-5">
           <div>
-            <h2 class="font-sports text-3xl text-white font-bold group-hover:text-orange-400 transition">{{ .name }}</h2>
+            <h2 class="font-sports text-3xl text-white font-bold group-hover:text-purple-400 transition">{{ .name }}</h2>
             <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1">{{ .category }} · {{ .gender }}</p>
             {{ with .league_title }}<p class="text-xs text-slate-500 mt-1">{{ . }}</p>{{ end }}
           </div>
@@ -59,7 +59,7 @@
 
       <!-- Action Button -->
       <div class="p-6 pt-0">
-        <a href="{{ (printf "teams/%s/" .slug) | relURL }}" class="block text-center w-full bg-slate-800 hover:bg-orange-500 text-slate-200 hover:text-white font-bold text-xs uppercase tracking-wider py-3 rounded-xl transition duration-200 shadow">
+        <a href="{{ (printf "teams/%s/" .slug) | relURL }}" class="block text-center w-full bg-slate-800 hover:bg-purple-500 text-slate-200 hover:text-white font-bold text-xs uppercase tracking-wider py-3 rounded-xl transition duration-200 shadow">
           Ver Detalle del Equipo →
         </a>
       </div>

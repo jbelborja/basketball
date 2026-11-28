@@ -7,7 +7,7 @@
     <span>/</span>
     <a href="{{ "games/" | relURL }}" class="hover:text-white transition">Calendario</a>
     <span>/</span>
-    <span class="text-orange-400">Detalle del Partido</span>
+    <span class="text-purple-400">Detalle del Partido</span>
   </nav>
 
   <!-- MATCH HEADER / SCOREBOARD HERO -->
@@ -18,7 +18,7 @@
     <!-- Match Metadata Bar -->
     <div class="relative z-10 px-6 py-4 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3 bg-slate-950/60">
       <div class="flex flex-wrap items-center gap-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-orange-400">
+        <span class="text-xs font-bold uppercase tracking-wider text-purple-400">
           {{ .Params.category }} {{ .Params.gender }}
         </span>
         {{ if .Params.league_title }}
@@ -74,9 +74,9 @@
           <div class="flex flex-col items-center md:items-end">
           {{ end }}
             <div class="relative mb-3">
-              <img src="{{ (.Params.team1_logo | default "images/teams/team1.jpg") | relURL }}" alt="{{ .Params.team1 }}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover ring-4 ring-slate-800 {{ if $team1_page }}group-hover:ring-orange-500{{ end }} transition-all duration-300 shadow-xl"/>
+              <img src="{{ (.Params.team1_logo | default "images/teams/team1.jpg") | relURL }}" alt="{{ .Params.team1 }}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover ring-4 ring-slate-800 {{ if $team1_page }}group-hover:ring-purple-500{{ end }} transition-all duration-300 shadow-xl"/>
             </div>
-            <h2 class="font-sports text-2xl sm:text-3xl text-white font-bold {{ if $team1_page }}group-hover:text-orange-400{{ end }} transition">{{ .Params.team1 }}</h2>
+            <h2 class="font-sports text-2xl sm:text-3xl text-white font-bold {{ if $team1_page }}group-hover:text-purple-400{{ end }} transition">{{ .Params.team1 }}</h2>
             <span class="text-xs text-slate-400 uppercase font-bold tracking-wider mt-1">Equipo Local</span>
           {{ if $team1_page }}
           </a>
@@ -89,15 +89,15 @@
         <div class="md:col-span-3 text-center py-4">
           {{ if and .Params.team1_score .Params.team2_score }}
           <div class="font-sports text-5xl sm:text-6xl font-bold text-white tracking-wider flex items-center justify-center gap-3">
-            <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-orange-400{{ end }}">{{ .Params.team1_score }}</span>
+            <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-purple-400{{ end }}">{{ .Params.team1_score }}</span>
             <span class="text-slate-600 text-3xl font-normal">-</span>
-            <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-orange-400{{ end }}">{{ .Params.team2_score }}</span>
+            <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-purple-400{{ end }}">{{ .Params.team2_score }}</span>
           </div>
           <span class="inline-block mt-2 text-[11px] uppercase tracking-widest text-slate-400 font-bold bg-slate-900 px-3 py-1 rounded-full border border-slate-800">
             Marcador Oficial
           </span>
           {{ else }}
-          <div class="font-sports text-5xl sm:text-6xl font-bold text-orange-400 tracking-wider">
+          <div class="font-sports text-5xl sm:text-6xl font-bold text-purple-400 tracking-wider">
             VS
           </div>
           <span class="inline-block mt-2 text-xs uppercase tracking-wider text-slate-400 font-bold">
@@ -116,9 +116,9 @@
           <div class="flex flex-col items-center md:items-start">
           {{ end }}
             <div class="relative mb-3">
-              <img src="{{ (.Params.team2_logo | default "images/teams/team2.jpg") | relURL }}" alt="{{ .Params.team2 }}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover ring-4 ring-slate-800 {{ if $team2_page }}group-hover:ring-orange-500{{ end }} transition-all duration-300 shadow-xl"/>
+              <img src="{{ (.Params.team2_logo | default "images/teams/team2.jpg") | relURL }}" alt="{{ .Params.team2 }}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover ring-4 ring-slate-800 {{ if $team2_page }}group-hover:ring-purple-500{{ end }} transition-all duration-300 shadow-xl"/>
             </div>
-            <h2 class="font-sports text-2xl sm:text-3xl text-white font-bold {{ if $team2_page }}group-hover:text-orange-400{{ end }} transition">{{ .Params.team2 }}</h2>
+            <h2 class="font-sports text-2xl sm:text-3xl text-white font-bold {{ if $team2_page }}group-hover:text-purple-400{{ end }} transition">{{ .Params.team2 }}</h2>
             <span class="text-xs text-slate-400 uppercase font-bold tracking-wider mt-1">Equipo Visitante</span>
           {{ if $team2_page }}
           </a>
@@ -133,12 +133,12 @@
     <!-- Match Venue Footer Pill -->
     <div class="relative z-10 bg-slate-950/80 px-6 py-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-slate-400">
       <div class="flex items-center gap-2 min-w-0 flex-1">
-        <span class="text-orange-400 font-bold flex-shrink-0">📍</span>
+        <span class="text-purple-400 font-bold flex-shrink-0">📍</span>
         {{ $venueLabel := (.Params.venue_title | default .Params.venue) }}
         {{ $venueSlug  := .Params.venue_slug }}
         {{ if $venueSlug }}
         <a href="{{ (printf "venues/%s/" $venueSlug) | relURL }}"
-           class="text-slate-200 font-medium hover:text-orange-400 hover:underline transition truncate"
+           class="text-slate-200 font-medium hover:text-purple-400 hover:underline transition truncate"
            title="{{ .Params.venue }}">{{ $venueLabel }}</a>
         {{ else }}
         <span class="text-slate-200 font-medium truncate" title="{{ .Params.venue }}">{{ $venueLabel }}</span>
@@ -184,7 +184,7 @@
             <td class="py-4 text-slate-300">{{ .Params.q2_home }}</td>
             <td class="py-4 text-slate-300">{{ .Params.q3_home }}</td>
             <td class="py-4 text-slate-300">{{ .Params.q4_home }}</td>
-            <td class="py-4 font-sports text-2xl font-bold text-orange-400">{{ .Params.team1_score }}</td>
+            <td class="py-4 font-sports text-2xl font-bold text-purple-400">{{ .Params.team1_score }}</td>
           </tr>
           <tr>
             <td class="text-left py-4 font-semibold text-slate-300 flex items-center gap-3">
@@ -250,7 +250,7 @@
   <!-- MATCH RECAP (CRÓNICA) -->
   <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6">
     <div class="border-b border-slate-800 pb-4">
-      <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Resumen y Análisis</span>
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Resumen y Análisis</span>
       <h3 class="font-sports text-3xl text-white font-bold uppercase tracking-tight">Crónica del Partido</h3>
     </div>
 
@@ -261,7 +261,7 @@
     {{ with .Params.referees }}
     <div class="pt-6 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
       <span><strong>Árbitros:</strong> {{ . }}</span>
-      <a href="{{ "games/" | relURL }}" class="text-orange-400 hover:text-orange-300 font-semibold transition">← Volver al Calendario</a>
+      <a href="{{ "games/" | relURL }}" class="text-purple-400 hover:text-purple-300 font-semibold transition">← Volver al Calendario</a>
     </div>
     {{ end }}
   </div>

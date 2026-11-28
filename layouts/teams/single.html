@@ -10,19 +10,19 @@
     <span>/</span>
     <a href="{{ "teams/" | relURL }}" class="hover:text-white transition">Equipos</a>
     <span>/</span>
-    <span class="text-orange-400">{{ .Title }}</span>
+    <span class="text-purple-400">{{ .Title }}</span>
   </nav>
 
   <!-- TEAM HERO BANNER -->
   <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 border border-slate-800 p-8 sm:p-12 shadow-2xl">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(249,115,22,0.1),transparent_50%)] pointer-events-none"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(147,51,234,0.12),transparent_50%)] pointer-events-none"></div>
 
     <div class="relative z-10 flex flex-col md:flex-row items-center md:items-start gap-8">
       
       <!-- Big Crest -->
       <div class="relative flex-shrink-0">
-        <img src="{{ (.Params.logo | default "images/teams/team1.jpg") | relURL }}" alt="{{ .Title }}" class="w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover ring-4 ring-orange-500/80 shadow-2xl"/>
-        <span class="absolute -bottom-2 right-2 bg-orange-500 text-white font-sports text-sm font-bold px-3 py-1 rounded-full shadow">
+        <img src="{{ (.Params.logo | default "images/teams/team1.jpg") | relURL }}" alt="{{ .Title }}" class="w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover ring-4 ring-purple-500/80 shadow-2xl"/>
+        <span class="absolute -bottom-2 right-2 bg-purple-500 text-white font-sports text-sm font-bold px-3 py-1 rounded-full shadow">
           #{{ .Params.league_position | default 1 }} LIGA
         </span>
       </div>
@@ -30,7 +30,7 @@
       <!-- Info Details -->
       <div class="space-y-4 text-center md:text-left flex-1">
         <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
-          <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-orange-500/10 text-orange-400 border border-orange-500/20">
+          <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-purple-500/10 text-purple-400 border border-purple-500/20">
             {{ .Params.category }} {{ .Params.gender }}
           </span>
           <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700">
@@ -85,7 +85,7 @@
       </div>
 
       <div class="pt-4 border-t border-slate-800 space-y-3">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-orange-400">Próximo Compromiso</h4>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-purple-400">Próximo Compromiso</h4>
         {{ $teamSlug := .Params.slug }}
         {{ $nextMatch := index (where (where .Site.Data.games "status" "Próximo") "home_slug" $teamSlug) 0 }}
         {{ if not $nextMatch }}
@@ -96,7 +96,7 @@
           <p class="text-xs text-slate-400">📅 {{ $nextMatch.date }}{{ with $nextMatch.time }} · 🕒 {{ . }}{{ end }}</p>
           <p class="font-bold text-white text-sm mt-1">{{ partial "teams/link.html" (dict "page" $ "slug" $nextMatch.home_slug "name" $nextMatch.home "class" "") }} vs {{ partial "teams/link.html" (dict "page" $ "slug" $nextMatch.away_slug "name" $nextMatch.away "class" "") }}</p>
           <p class="text-xs text-slate-500 mt-1">📍 {{ $nextMatch.venue }}</p>
-          <a href="{{ (printf "games/%s/" $nextMatch.slug) | relURL }}" class="inline-block mt-2 text-xs font-bold text-orange-400 hover:underline">Ver detalles →</a>
+          <a href="{{ (printf "games/%s/" $nextMatch.slug) | relURL }}" class="inline-block mt-2 text-xs font-bold text-purple-400 hover:underline">Ver detalles →</a>
         </div>
         {{ else }}
         <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800 text-xs text-slate-400">
@@ -110,7 +110,7 @@
     <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
       <div class="flex items-center justify-between border-b border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Temporada 2026/27</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Temporada 2026/27</span>
           <h3 class="font-sports text-2xl text-white font-bold uppercase tracking-wider">Calendario de Partidos</h3>
         </div>
       </div>
@@ -143,31 +143,31 @@
             <div class="flex items-center justify-between gap-4">
               <!-- Team 1 -->
               <div class="flex-1 text-right flex flex-col sm:flex-row items-end sm:items-center justify-end gap-2">
-                {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team1_slug "name" .Params.team1 "class" (printf "font-sports text-sm sm:text-lg font-bold leading-tight %s" (cond (eq .Params.team1 $teamName) "text-orange-400" "text-white"))) }}
+                {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team1_slug "name" .Params.team1 "class" (printf "font-sports text-sm sm:text-lg font-bold leading-tight %s" (cond (eq .Params.team1 $teamName) "text-purple-400" "text-white"))) }}
               </div>
 
               <!-- Score / VS -->
               <div class="flex-shrink-0 text-center px-3">
                 {{ if eq (lower .Params.status) "finalizado" }}
                 <div class="font-sports text-xl sm:text-2xl font-bold text-white tracking-wider bg-slate-900 px-3 py-1 rounded-xl border border-slate-800">
-                  <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-orange-400{{ end }}">{{ .Params.team1_score }}</span>
+                  <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-purple-400{{ end }}">{{ .Params.team1_score }}</span>
                   <span class="text-slate-600 mx-1">-</span>
-                  <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-orange-400{{ end }}">{{ .Params.team2_score }}</span>
+                  <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-purple-400{{ end }}">{{ .Params.team2_score }}</span>
                 </div>
                 {{ else }}
-                <div class="font-sports text-lg sm:text-xl font-bold text-orange-400 bg-slate-900 px-3 py-1 rounded-xl border border-slate-800">VS</div>
+                <div class="font-sports text-lg sm:text-xl font-bold text-purple-400 bg-slate-900 px-3 py-1 rounded-xl border border-slate-800">VS</div>
                 {{ end }}
               </div>
 
               <!-- Team 2 -->
               <div class="flex-1 text-left flex flex-col sm:flex-row items-start sm:items-center justify-start gap-2">
-                {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team2_slug "name" .Params.team2 "class" (printf "font-sports text-sm sm:text-lg font-bold leading-tight %s" (cond (eq .Params.team2 $teamName) "text-orange-400" "text-white"))) }}
+                {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team2_slug "name" .Params.team2 "class" (printf "font-sports text-sm sm:text-lg font-bold leading-tight %s" (cond (eq .Params.team2 $teamName) "text-purple-400" "text-white"))) }}
               </div>
             </div>
 
             <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between gap-3 text-xs">
               <span class="text-slate-400 truncate flex-1">📍 {{ .Params.venue_title | default .Params.venue }}</span>
-              <a href="{{ .RelPermalink }}" class="text-orange-400 font-bold hover:underline flex-shrink-0">Detalle →</a>
+              <a href="{{ .RelPermalink }}" class="text-purple-400 font-bold hover:underline flex-shrink-0">Detalle →</a>
             </div>
           </div>
           {{ end }}

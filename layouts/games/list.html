@@ -4,9 +4,9 @@
   <!-- HEADER -->
   <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-6">
     <div>
-      <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Temporada Oficial</span>
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Temporada Oficial</span>
       <h1 class="font-sports text-3xl sm:text-5xl text-white font-bold uppercase tracking-tight">
-        Calendario & Resultados <span id="display-selected-team" class="text-orange-400"></span>
+        Calendario & Resultados <span id="display-selected-team" class="text-purple-400"></span>
       </h1>
       <p class="text-slate-400 text-sm mt-1">Encuentros ordenados por fecha del {{ .Site.Data.club.name }} y sus grupos federados.</p>
     </div>
@@ -15,7 +15,7 @@
     <div class="flex flex-col items-end gap-3">
       <!-- League Select -->
       <div class="inline-flex items-center gap-2 bg-slate-800/70 p-1 rounded-xl border border-slate-700/60 text-xs">
-        <select id="filter-league" class="bg-slate-900 border-0 rounded-lg text-slate-200 py-1.5 px-3 font-medium focus:ring-1 focus:ring-orange-500 cursor-pointer max-w-[200px] truncate">
+        <select id="filter-league" class="bg-slate-900 border-0 rounded-lg text-slate-200 py-1.5 px-3 font-medium focus:ring-1 focus:ring-purple-500 cursor-pointer max-w-[200px] truncate">
           <option value="all">Todas las Ligas</option>
           {{ $leagueToTeams := dict }}
           {{ range (where .Site.RegularPages "Section" "games") }}
@@ -36,7 +36,7 @@
 
       <!-- Status Pills -->
       <div class="inline-flex rounded-2xl bg-slate-900 border border-slate-800 p-1.5" id="status-filter-container">
-        <button type="button" data-status-btn="all" class="px-4 py-2 rounded-xl text-xs font-bold transition bg-orange-500 text-white">
+        <button type="button" data-status-btn="all" class="px-4 py-2 rounded-xl text-xs font-bold transition bg-purple-500 text-white">
           Todos
         </button>
         <button type="button" data-status-btn="finalizado" class="px-4 py-2 rounded-xl text-xs font-bold transition text-slate-400 hover:text-white">
@@ -62,7 +62,7 @@
       <!-- Top Metadata Header -->
       <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800/80 text-xs">
         <div class="flex items-center gap-2 flex-wrap">
-          <span class="px-2.5 py-1 rounded-full bg-slate-950 text-orange-400 font-bold border border-slate-800">
+          <span class="px-2.5 py-1 rounded-full bg-slate-950 text-purple-400 font-bold border border-slate-800">
             {{ .Params.category }} {{ .Params.gender }}
           </span>
           {{ if .Params.league_title }}
@@ -94,7 +94,7 @@
         <!-- Home Team (4 cols) -->
         <div class="md:col-span-4 flex flex-col md:flex-row items-center gap-2 md:gap-3 md:justify-end text-center md:text-right">
           <div class="order-2 md:order-1 flex-1 md:flex-initial">
-            {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team1_slug "name" .Params.team1 "class" "font-sports text-base sm:text-2xl font-bold text-white group-hover:text-orange-400 transition block leading-tight line-clamp-2 md:line-clamp-none") }}
+            {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team1_slug "name" .Params.team1 "class" "font-sports text-base sm:text-2xl font-bold text-white group-hover:text-purple-400 transition block leading-tight line-clamp-2 md:line-clamp-none") }}
             <span class="hidden md:block text-[10px] text-slate-500 uppercase font-semibold">Local</span>
           </div>
           <img src="{{ (.Params.team1_logo | default .Site.Data.club.logo) | relURL }}" alt="{{ .Params.team1 }}" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover ring-2 ring-slate-800 shadow order-1 md:order-2 flex-shrink-0"/>
@@ -105,12 +105,12 @@
           <div class="inline-block px-2 py-1.5 sm:px-4 sm:py-2 bg-slate-950 rounded-xl sm:rounded-2xl border border-slate-800/80">
             {{ if eq (lower .Params.status) "finalizado" }}
             <div class="font-sports text-2xl sm:text-4xl font-bold text-white tracking-wider whitespace-nowrap">
-              <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-orange-400{{ end }}">{{ .Params.team1_score }}</span>
+              <span class="{{ if gt .Params.team1_score .Params.team2_score }}text-purple-400{{ end }}">{{ .Params.team1_score }}</span>
               <span class="text-slate-600">-</span>
-              <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-orange-400{{ end }}">{{ .Params.team2_score }}</span>
+              <span class="{{ if gt .Params.team2_score .Params.team1_score }}text-purple-400{{ end }}">{{ .Params.team2_score }}</span>
             </div>
             {{ else }}
-            <div class="font-sports text-2xl sm:text-3xl font-bold text-orange-400">VS</div>
+            <div class="font-sports text-2xl sm:text-3xl font-bold text-purple-400">VS</div>
             {{ end }}
           </div>
         </div>
@@ -119,7 +119,7 @@
         <div class="md:col-span-4 flex flex-col md:flex-row items-center gap-2 md:gap-3 text-center md:text-left">
           <img src="{{ (.Params.team2_logo | default "images/teams/rival.png") | relURL }}" alt="{{ .Params.team2 }}" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover ring-2 ring-slate-800 shadow flex-shrink-0"/>
           <div>
-            {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team2_slug "name" .Params.team2 "class" "font-sports text-base sm:text-2xl font-bold text-white group-hover:text-orange-400 transition block leading-tight line-clamp-2 md:line-clamp-none") }}
+            {{ partial "teams/link.html" (dict "page" $ "slug" .Params.team2_slug "name" .Params.team2 "class" "font-sports text-base sm:text-2xl font-bold text-white group-hover:text-purple-400 transition block leading-tight line-clamp-2 md:line-clamp-none") }}
             <span class="hidden md:block text-[10px] text-slate-500 uppercase font-semibold">Visitante</span>
           </div>
         </div>
@@ -129,9 +129,9 @@
       <!-- Bottom Venue & Action Footer -->
       <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
         <div class="flex items-center gap-1.5 min-w-0 w-full sm:w-auto flex-1 overflow-hidden">
-          <span class="text-orange-400 font-bold flex-shrink-0">📍</span>
+          <span class="text-purple-400 font-bold flex-shrink-0">📍</span>
           <a href="{{ (printf "venues/%s/" .Params.venue_slug) | relURL }}"
-             class="text-slate-300 hover:text-orange-400 font-medium truncate transition underline decoration-slate-700 hover:decoration-orange-400"
+             class="text-slate-300 hover:text-purple-400 font-medium truncate transition underline decoration-slate-700 hover:decoration-purple-400"
              title="{{ .Params.venue }}">
             {{ .Params.venue_title | default .Params.venue }}
           </a>
@@ -148,7 +148,7 @@
             📅 Calendario
           </a>
           {{ end }}
-          <a href="{{ .RelPermalink }}" class="inline-flex flex-1 sm:flex-none justify-center items-center gap-1.5 bg-slate-800 hover:bg-orange-500 text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider px-4 py-2 rounded-xl transition">
+          <a href="{{ .RelPermalink }}" class="inline-flex flex-1 sm:flex-none justify-center items-center gap-1.5 bg-slate-800 hover:bg-purple-500 text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider px-4 py-2 rounded-xl transition">
             Ficha Detalle <span>→</span>
           </a>
         </div>
