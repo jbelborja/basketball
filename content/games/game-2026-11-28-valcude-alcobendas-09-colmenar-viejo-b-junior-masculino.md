@@ -1,16 +1,16 @@
 ---
-title: "VALCUDE ALCOBENDAS 09 VS COLMENAR VIEJO B"
+title: "VALCUDE ALCOBENDAS 09 71 - 55 COLMENAR VIEJO B"
 date: 2026-11-28T15:45:00
 time: "15:45"
 team1: "VALCUDE ALCOBENDAS 09"
 team1_slug: "valcude-alcobendas-09"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 71
 team2: "COLMENAR VIEJO B"
 team2_slug: "colmenar-viejo-b-junior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 55
+status: "Finalizado"
 venue: "AMAYA VALDEMORO, PABELLON Pista 1 CRTA. ALCOBENDAS-BARAJAS, Km. 1,200, Alcobendas"
 venue_slug: "amaya-valdemoro-pabellon-pista-1-crta-alcobendas-barajas-km-1-200-alcobendas"
 venue_title: "AMAYA VALDEMORO"

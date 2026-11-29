@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO B VS OROQUIETA ESPINILLO C.D.E."
+title: "COLMENAR VIEJO B 66 - 61 OROQUIETA ESPINILLO C.D.E."
 date: 2026-11-28T13:00:00
 time: "13:00"
 team1: "COLMENAR VIEJO B"
 team1_slug: "colmenar-viejo-b-cadete-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 66
 team2: "OROQUIETA ESPINILLO C.D.E."
 team2_slug: "oroquieta-espinillo-c-d-e"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 61
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

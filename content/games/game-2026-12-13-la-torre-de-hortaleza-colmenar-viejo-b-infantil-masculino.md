@@ -1,7 +1,7 @@
 ---
 title: "LA TORRE DE HORTALEZA VS COLMENAR VIEJO B"
-date: 2027-07-01T17:45:00
-time: "17:45"
+date: 2026-12-13T11:30:00
+time: "11:30"
 team1: "LA TORRE DE HORTALEZA"
 team1_slug: "la-torre-de-hortaleza"
 team1_logo: "images/teams/rival.png"
@@ -18,9 +18,9 @@ venue_address: "59, Madrid"
 category: "Infantil"
 gender: "masculino"
 league_title: "Infantil Masc. Pref. - PRIMERA 3\u00aa DIVISION - GRUPO 4"
-uid: "game-2027-07-01-la-torre-de-hortaleza-colmenar-viejo-b-infantil-masculino"
-slug: "game-2027-07-01-la-torre-de-hortaleza-colmenar-viejo-b-infantil-masculino"
-weight: 51220270701174599
+uid: "game-2026-12-13-la-torre-de-hortaleza-colmenar-viejo-b-infantil-masculino"
+slug: "game-2026-12-13-la-torre-de-hortaleza-colmenar-viejo-b-infantil-masculino"
+weight: 51220261213113056
 ---
 
 Encuentro correspondiente a la categoría Infantil (masculino) entre **LA TORRE DE HORTALEZA** y **COLMENAR VIEJO B**.

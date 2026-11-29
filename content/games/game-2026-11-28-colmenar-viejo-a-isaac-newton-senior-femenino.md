@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO A VS ISAAC NEWTON"
+title: "COLMENAR VIEJO A 63 - 59 ISAAC NEWTON"
 date: 2026-11-28T13:30:00
 time: "13:30"
 team1: "COLMENAR VIEJO A"
 team1_slug: "colmenar-viejo-a-senior-femenino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 63
 team2: "ISAAC NEWTON"
 team2_slug: "isaac-newton"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 59
+status: "Finalizado"
 venue: "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo"
 venue_slug: "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo"
 venue_title: "JUAN ANTONIO SAMARANCH"

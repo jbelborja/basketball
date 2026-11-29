@@ -1,16 +1,16 @@
 ---
-title: "TRES CANTOS A VS COLMENAR VIEJO"
+title: "TRES CANTOS A 56 - 5 COLMENAR VIEJO"
 date: 2026-11-28T13:00:00
 time: "13:00"
 team1: "TRES CANTOS A"
 team1_slug: "tres-cantos-a"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 56
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-benjamin-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 5
+status: "Finalizado"
 venue: "LA LUZ, PABELLON PISTA 3 AVENIDA DE LA LUZ, 6, Tres Cantos"
 venue_slug: "la-luz-pabellon-pista-3-avenida-de-la-luz-6-tres-cantos"
 venue_title: "LA LUZ"

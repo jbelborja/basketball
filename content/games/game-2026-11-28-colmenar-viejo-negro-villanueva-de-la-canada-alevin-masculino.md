@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO NEGRO VS VILLANUEVA DE LA CA\u00d1ADA"
+title: "COLMENAR VIEJO NEGRO 57 - 6 VILLANUEVA DE LA CA\u00d1ADA"
 date: 2026-11-28T09:30:00
 time: "09:30"
 team1: "COLMENAR VIEJO NEGRO"
 team1_slug: "colmenar-viejo-negro-alevin-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 57
 team2: "VILLANUEVA DE LA CA\u00d1ADA"
 team2_slug: "villanueva-de-la-canada"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 6
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

@@ -1,16 +1,16 @@
 ---
-title: "BASKET ARANJUEZ RUBIOCAR VS COLMENAR VIEJO"
+title: "BASKET ARANJUEZ RUBIOCAR 64 - 40 COLMENAR VIEJO"
 date: 2026-11-28T09:00:00
 time: "09:00"
 team1: "BASKET ARANJUEZ RUBIOCAR"
 team1_slug: "basket-aranjuez-rubiocar"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 64
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-alevin-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 40
+status: "Finalizado"
 venue: "LAS OLIVAS, CIUDAD DEPORTIVA C/ JUAN DE HERRERA, 1, Aranjuez"
 venue_slug: "las-olivas-ciudad-deportiva-c-juan-de-herrera-1-aranjuez"
 venue_title: "LAS OLIVAS"

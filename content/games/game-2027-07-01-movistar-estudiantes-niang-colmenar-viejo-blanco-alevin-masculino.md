@@ -1,7 +1,7 @@
 ---
 title: "MOVISTAR ESTUDIANTES NIANG VS COLMENAR VIEJO BLANCO"
-date: 2026-11-28T18:15:00
-time: "18:15"
+date: 2027-07-01T00:00:00
+time: ""
 team1: "MOVISTAR ESTUDIANTES NIANG"
 team1_slug: "movistar-estudiantes-niang"
 team1_logo: "images/teams/rival.png"
@@ -18,9 +18,9 @@ venue_address: "INSTITUTO (Pista mini) SERRANO, 129, Madrid"
 category: "Alev\u00edn"
 gender: "masculino"
 league_title: "Alv Mas 1\u00baa\u00f1o LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 9"
-uid: "game-2026-11-28-movistar-estudiantes-niang-colmenar-viejo-blanco-alevin-masculino"
-slug: "game-2026-11-28-movistar-estudiantes-niang-colmenar-viejo-blanco-alevin-masculino"
-weight: 61020261128181593
+uid: "game-2027-07-01-movistar-estudiantes-niang-colmenar-viejo-blanco-alevin-masculino"
+slug: "game-2027-07-01-movistar-estudiantes-niang-colmenar-viejo-blanco-alevin-masculino"
+weight: 61020270701000004
 ---
 
 Encuentro correspondiente a la categoría Alevín (masculino) entre **MOVISTAR ESTUDIANTES NIANG** y **COLMENAR VIEJO BLANCO**.

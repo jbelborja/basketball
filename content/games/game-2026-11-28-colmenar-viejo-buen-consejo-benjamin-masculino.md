@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO VS BUEN CONSEJO"
+title: "COLMENAR VIEJO 49 - 50 BUEN CONSEJO"
 date: 2026-11-28T11:15:00
 time: "11:15"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 49
 team2: "BUEN CONSEJO"
 team2_slug: "buen-consejo"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 50
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"
