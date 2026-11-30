@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO A VS DISTRITO CARABANCHEL"
+title: "COLMENAR VIEJO A 69 - 51 DISTRITO CARABANCHEL"
 date: 2026-11-29T13:15:00
 time: "13:15"
 team1: "COLMENAR VIEJO A"
 team1_slug: "colmenar-viejo-a-senior-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 69
 team2: "DISTRITO CARABANCHEL"
 team2_slug: "distrito-carabanchel"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 51
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

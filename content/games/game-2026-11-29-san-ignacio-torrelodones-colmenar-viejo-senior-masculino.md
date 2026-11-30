@@ -1,16 +1,16 @@
 ---
-title: "SAN IGNACIO TORRELODONES VS COLMENAR VIEJO"
+title: "SAN IGNACIO TORRELODONES 73 - 61 COLMENAR VIEJO"
 date: 2026-11-29T20:00:00
 time: "20:00"
 team1: "SAN IGNACIO TORRELODONES"
 team1_slug: "san-ignacio-torrelodones"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 73
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-senior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 61
+status: "Finalizado"
 venue: "MARIA DE VILLOTA, PABELLON ARROYO DE LOS VIALES, 4, Torrelodones"
 venue_slug: "maria-de-villota-pabellon-arroyo-de-los-viales-4-torrelodones"
 venue_title: "MARIA DE VILLOTA"

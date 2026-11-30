@@ -1,16 +1,16 @@
 ---
-title: "SALTIUM ALCORC\u00d3N BASKET VS COLMENAR VIEJO B"
+title: "SALTIUM ALCORC\u00d3N BASKET 62 - 65 COLMENAR VIEJO B"
 date: 2026-11-29T17:00:00
 time: "17:00"
 team1: "SALTIUM ALCORC\u00d3N BASKET"
 team1_slug: "saltium-alcorcon-basket"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 62
 team2: "COLMENAR VIEJO B"
 team2_slug: "colmenar-viejo-b-senior-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 65
+status: "Finalizado"
 venue: "LA CANALEJA, PABELLON PISTA 1 AVENIDA CIRCUNVALACION NORTE, 1, Alcorc\u00f3n"
 venue_slug: "la-canaleja-pabellon-pista-1-avenida-circunvalacion-norte-1-alcorcon"
 venue_title: "LA CANALEJA"
