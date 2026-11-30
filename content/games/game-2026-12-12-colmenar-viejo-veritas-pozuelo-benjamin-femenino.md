@@ -1,7 +1,7 @@
 ---
 title: "COLMENAR VIEJO VS VERITAS POZUELO"
-date: 2026-12-12T00:00:00
-time: ""
+date: 2026-12-12T11:30:00
+time: "11:30"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-benjamin-femenino"
 team1_logo: "images/teams/cbcolmenar.png"
@@ -20,7 +20,7 @@ gender: "femenino"
 league_title: "Benj F.2\u00baa\u00f1o LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 6"
 uid: "game-2026-12-12-colmenar-viejo-veritas-pozuelo-benjamin-femenino"
 slug: "game-2026-12-12-colmenar-viejo-veritas-pozuelo-benjamin-femenino"
-weight: 72020261212000012
+weight: 72020261212113012
 ---
 
 Encuentro correspondiente a la categoría Benjamín (femenino) entre **COLMENAR VIEJO** y **VERITAS POZUELO**.

@@ -1,7 +1,7 @@
 ---
 title: "COLMENAR VIEJO VS MIRASUR SCHOOL"
-date: 2026-12-12T00:00:00
-time: ""
+date: 2026-12-12T13:15:00
+time: "13:15"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11"
 team1_logo: "images/teams/cbcolmenar.png"
@@ -20,7 +20,7 @@ gender: "masculino"
 league_title: "Benj Mas 2\u00baa\u00f1o LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 11"
 uid: "game-2026-12-12-colmenar-viejo-mirasur-school-benjamin-masculino"
 slug: "game-2026-12-12-colmenar-viejo-mirasur-school-benjamin-masculino"
-weight: 71020261212000088
+weight: 71020261212131588
 ---
 
 Encuentro correspondiente a la categoría Benjamín (masculino) entre **COLMENAR VIEJO** y **MIRASUR SCHOOL**.

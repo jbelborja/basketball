@@ -6,7 +6,7 @@
     "raw_venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo",
-    "matches_count": 215
+    "matches_count": 211
   },
   {
     "slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
@@ -15,7 +15,7 @@
     "raw_venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo",
-    "matches_count": 9
+    "matches_count": 13
   },
   {
     "slug": "liceo-frances-pabellon-colegio-avda-de-los-madronos-frente-n-42-madrid",
@@ -756,12 +756,12 @@
     "matches_count": 1
   },
   {
-    "slug": "irlandesas-colegio-descubierto-begonia-257-alcobendas",
+    "slug": "irlandesas-colegio-semicubierto-begonia-257-alcobendas",
     "title": "IRLANDESAS",
-    "address": "COLEGIO (Descubierto) BEGONIA, 257, Alcobendas",
-    "raw_venue": "IRLANDESAS, COLEGIO (Descubierto) BEGONIA, 257, Alcobendas",
-    "maps_embed": "https://maps.google.com/maps?q=IRLANDESAS%2C%20COLEGIO%20%28Descubierto%29%20BEGONIA%2C%20257%2C%20Alcobendas&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=IRLANDESAS%2C%20COLEGIO%20%28Descubierto%29%20BEGONIA%2C%20257%2C%20Alcobendas",
+    "address": "COLEGIO (Semicubierto) BEGONIA, 257, Alcobendas",
+    "raw_venue": "IRLANDESAS, COLEGIO (Semicubierto) BEGONIA, 257, Alcobendas",
+    "maps_embed": "https://maps.google.com/maps?q=IRLANDESAS%2C%20COLEGIO%20%28Semicubierto%29%20BEGONIA%2C%20257%2C%20Alcobendas&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=IRLANDESAS%2C%20COLEGIO%20%28Semicubierto%29%20BEGONIA%2C%20257%2C%20Alcobendas",
     "matches_count": 1
   },
   {
@@ -1071,12 +1071,12 @@
     "matches_count": 1
   },
   {
-    "slug": "recuerdo-colegio-descubierto-plaza-duque-de-pastrana-5-madrid",
+    "slug": "recuerdo-pabellon-colegio-plaza-duque-de-pastrana-5-madrid",
     "title": "RECUERDO",
-    "address": "COLEGIO (Descubierto) PLAZA DUQUE DE PASTRANA, 5, Madrid",
-    "raw_venue": "RECUERDO, COLEGIO (Descubierto) PLAZA DUQUE DE PASTRANA, 5, Madrid",
-    "maps_embed": "https://maps.google.com/maps?q=RECUERDO%2C%20COLEGIO%20%28Descubierto%29%20PLAZA%20DUQUE%20DE%20PASTRANA%2C%205%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=RECUERDO%2C%20COLEGIO%20%28Descubierto%29%20PLAZA%20DUQUE%20DE%20PASTRANA%2C%205%2C%20Madrid",
+    "address": "PABELLON COLEGIO PLAZA DUQUE DE PASTRANA, 5, Madrid",
+    "raw_venue": "RECUERDO, PABELLON COLEGIO PLAZA DUQUE DE PASTRANA, 5, Madrid",
+    "maps_embed": "https://maps.google.com/maps?q=RECUERDO%2C%20PABELLON%20COLEGIO%20PLAZA%20DUQUE%20DE%20PASTRANA%2C%205%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=RECUERDO%2C%20PABELLON%20COLEGIO%20PLAZA%20DUQUE%20DE%20PASTRANA%2C%205%2C%20Madrid",
     "matches_count": 1
   },
   {

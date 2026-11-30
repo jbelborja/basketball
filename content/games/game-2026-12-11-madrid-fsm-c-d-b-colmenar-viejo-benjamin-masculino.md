@@ -1,7 +1,7 @@
 ---
 title: "MADRID FSM C.D.B. VS COLMENAR VIEJO"
-date: 2027-07-01T10:00:00
-time: "10:00"
+date: 2026-12-11T19:30:00
+time: "19:30"
 team1: "MADRID FSM C.D.B."
 team1_slug: "madrid-fsm-c-d-b"
 team1_logo: "images/teams/rival.png"
@@ -18,9 +18,9 @@ venue_address: "Madrid"
 category: "Benjam\u00edn"
 gender: "masculino"
 league_title: "Benj Mas 2\u00baa\u00f1o LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 11"
-uid: "game-2027-07-01-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino"
-slug: "game-2027-07-01-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino"
-weight: 71020270701100009
+uid: "game-2026-12-11-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino"
+slug: "game-2026-12-11-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino"
+weight: 71020261211193081
 ---
 
 Encuentro correspondiente a la categoría Benjamín (masculino) entre **MADRID FSM C.D.B.** y **COLMENAR VIEJO**.
