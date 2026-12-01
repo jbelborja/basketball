@@ -81,15 +81,6 @@
     "matches_count": 3
   },
   {
-    "slug": "daganzo-pabellon-municipal-calle-don-quijote-de-la-mancha-1-daganzo-de-arriba",
-    "title": "DAGANZO",
-    "address": "PABELLON MUNICIPAL CALLE DON QUIJOTE DE LA MANCHA, 1, Daganzo de Arriba",
-    "raw_venue": "DAGANZO, PABELLON MUNICIPAL CALLE DON QUIJOTE DE LA MANCHA, 1, Daganzo de Arriba",
-    "maps_embed": "https://maps.google.com/maps?q=DAGANZO%2C%20PABELLON%20MUNICIPAL%20CALLE%20DON%20QUIJOTE%20DE%20LA%20MANCHA%2C%201%2C%20Daganzo%20de%20Arriba&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=DAGANZO%2C%20PABELLON%20MUNICIPAL%20CALLE%20DON%20QUIJOTE%20DE%20LA%20MANCHA%2C%201%2C%20Daganzo%20de%20Arriba",
-    "matches_count": 3
-  },
-  {
     "slug": "el-prado-pabellon-colegio-costa-brava-4-madrid",
     "title": "EL PRADO",
     "address": "PABELLON COLEGIO COSTA BRAVA, 4, Madrid",
@@ -213,6 +204,15 @@
     "raw_venue": "COLEGIO BERNADETTE, PABELLON CALLE SANTA BERNARDITA, 1, Aravaca",
     "maps_embed": "https://maps.google.com/maps?q=COLEGIO%20BERNADETTE%2C%20PABELLON%20CALLE%20SANTA%20BERNARDITA%2C%201%2C%20Aravaca&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=COLEGIO%20BERNADETTE%2C%20PABELLON%20CALLE%20SANTA%20BERNARDITA%2C%201%2C%20Aravaca",
+    "matches_count": 2
+  },
+  {
+    "slug": "daganzo-pabellon-municipal-calle-don-quijote-de-la-mancha-1-daganzo-de-arriba",
+    "title": "DAGANZO",
+    "address": "PABELLON MUNICIPAL CALLE DON QUIJOTE DE LA MANCHA, 1, Daganzo de Arriba",
+    "raw_venue": "DAGANZO, PABELLON MUNICIPAL CALLE DON QUIJOTE DE LA MANCHA, 1, Daganzo de Arriba",
+    "maps_embed": "https://maps.google.com/maps?q=DAGANZO%2C%20PABELLON%20MUNICIPAL%20CALLE%20DON%20QUIJOTE%20DE%20LA%20MANCHA%2C%201%2C%20Daganzo%20de%20Arriba&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=DAGANZO%2C%20PABELLON%20MUNICIPAL%20CALLE%20DON%20QUIJOTE%20DE%20LA%20MANCHA%2C%201%2C%20Daganzo%20de%20Arriba",
     "matches_count": 2
   },
   {
@@ -447,6 +447,15 @@
     "raw_venue": "ANDRES CASADO, PABELLON AVDA. JUAN CARLOS I, 12, Getafe",
     "maps_embed": "https://maps.google.com/maps?q=ANDRES%20CASADO%2C%20PABELLON%20AVDA.%20JUAN%20CARLOS%20I%2C%2012%2C%20Getafe&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=ANDRES%20CASADO%2C%20PABELLON%20AVDA.%20JUAN%20CARLOS%20I%2C%2012%2C%20Getafe",
+    "matches_count": 1
+  },
+  {
+    "slug": "angel-berzal-pabellon-camino-de-fresno-s-n-daganzo-de-arriba",
+    "title": "ANGEL BERZAL",
+    "address": "PABELLON CAMINO DE FRESNO, S/N, Daganzo de Arriba",
+    "raw_venue": "ANGEL BERZAL, PABELLON CAMINO DE FRESNO, S/N, Daganzo de Arriba",
+    "maps_embed": "https://maps.google.com/maps?q=ANGEL%20BERZAL%2C%20PABELLON%20CAMINO%20DE%20FRESNO%2C%20S/N%2C%20Daganzo%20de%20Arriba&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=ANGEL%20BERZAL%2C%20PABELLON%20CAMINO%20DE%20FRESNO%2C%20S/N%2C%20Daganzo%20de%20Arriba",
     "matches_count": 1
   },
   {

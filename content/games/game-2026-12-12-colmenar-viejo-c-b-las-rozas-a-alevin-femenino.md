@@ -1,7 +1,7 @@
 ---
 title: "COLMENAR VIEJO VS C.B. LAS ROZAS \"A\""
-date: 2026-12-12T00:00:00
-time: ""
+date: 2026-12-12T13:15:00
+time: "13:15"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-alevin-femenino-alv-fem-2-ano-liga-marco-aldany-plata-primera-fase-grupo-13"
 team1_logo: "images/teams/cbcolmenar.png"
@@ -20,7 +20,7 @@ gender: "femenino"
 league_title: "Alv Fem 2\u00baa\u00f1o LIGA MARCO ALDANY - PLATA - PRIMERA FASE - GRUPO 13"
 uid: "game-2026-12-12-colmenar-viejo-c-b-las-rozas-a-alevin-femenino"
 slug: "game-2026-12-12-colmenar-viejo-c-b-las-rozas-a-alevin-femenino"
-weight: 62020261212000012
+weight: 62020261212131512
 ---
 
 Encuentro correspondiente a la categoría Alevín (femenino) entre **COLMENAR VIEJO** y **C.B. LAS ROZAS "A"**.
