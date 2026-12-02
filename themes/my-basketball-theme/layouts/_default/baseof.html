@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>{{ .Title }} | {{ .Site.Data.club.name }}</title>
+  <title>{{ .Title }} | {{ hugo.Data.club.name }}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,9 +20,9 @@
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-3">
         <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-purple-500/20 text-purple-400 border border-purple-500/30">
-          {{ upper .Site.Data.club.name }}
+          {{ upper hugo.Data.club.name }}
         </span>
-        {{ $lastFinished := index (where .Site.Data.games "status" "Finalizado") 0 }}
+        {{ $lastFinished := index (where hugo.Data.games "status" "Finalizado") 0 }}
         {{ if $lastFinished }}
         <span class="text-slate-300 font-medium">{{ partial "teams/link.html" (dict "page" $ "slug" $lastFinished.home_slug "name" $lastFinished.home "class" "") }} {{ $lastFinished.home_score }} - {{ $lastFinished.away_score }} {{ partial "teams/link.html" (dict "page" $ "slug" $lastFinished.away_slug "name" $lastFinished.away "class" "") }}</span>
         <span class="text-slate-500 hidden sm:inline">| {{ $lastFinished.category }} {{ $lastFinished.gender }}</span>
@@ -31,7 +31,7 @@
         {{ end }}
       </div>
       <div class="flex items-center gap-4 text-slate-400">
-        {{ $nextUp := index (where .Site.Data.games "status" "Próximo") 0 }}
+        {{ $nextUp := index (where hugo.Data.games "status" "Próximo") 0 }}
         {{ if $nextUp }}
         <span class="hover:text-purple-400 transition flex items-center gap-1 font-semibold">
           Próximo partido: {{ $nextUp.date }} ({{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.home_slug "name" $nextUp.home "class" "") }} vs {{ partial "teams/link.html" (dict "page" $ "slug" $nextUp.away_slug "name" $nextUp.away "class" "") }}). <a href="{{ (printf "games/%s/" $nextUp.slug) | relURL }}" class="text-purple-400">Ficha →</a>
@@ -53,12 +53,12 @@
         <!-- Brand Logo & Title -->
         <a href="{{ "" | relURL }}" class="flex items-center gap-3 group flex-shrink-0 whitespace-nowrap">
           <div class="relative flex-shrink-0">
-            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-12 w-12 rounded-full object-cover ring-2 ring-purple-500 ring-offset-2 ring-offset-slate-900 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-purple-500/20"/>
+            <img src="{{ hugo.Data.club.logo | relURL }}" alt="{{ hugo.Data.club.name }}" class="h-12 w-12 rounded-full object-cover ring-2 ring-purple-500 ring-offset-2 ring-offset-slate-900 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-purple-500/20"/>
             <span class="absolute -bottom-1 -right-1 bg-purple-500 text-[9px] font-extrabold px-1.5 py-0.2 rounded text-white font-sports uppercase tracking-wider">CB</span>
           </div>
           <div>
             <div class="font-sports text-lg sm:text-2xl font-bold tracking-wider uppercase text-white group-hover:text-purple-400 transition">
-              {{ upper .Site.Data.club.name }}
+              {{ upper hugo.Data.club.name }}
             </div>
             <div class="text-[11px] font-semibold tracking-widest uppercase text-purple-300">
               #ColmeWin · Pasión por el baloncesto
@@ -91,7 +91,7 @@
             <select id="filter-team" class="bg-slate-900 border-0 rounded-lg text-slate-200 py-1 px-2.5 font-medium focus:ring-1 focus:ring-purple-500 cursor-pointer capitalize">
               <option value="all">Todos los Equipos</option>
               {{ $uniqueTeams := slice }}
-              {{ range .Site.Data.teams }}
+              {{ range hugo.Data.teams }}
                 {{ $teamKey := printf "%s|%s" (lower .category) (lower .gender) }}
                 {{ $teamDisplay := printf "%s %s" .category .gender }}
                 {{ if not (in $uniqueTeams $teamKey) }}
@@ -137,7 +137,7 @@
         <select id="filter-team-mobile" class="w-full bg-slate-800 border border-slate-700 rounded-xl text-slate-200 py-2 px-3 text-sm font-medium focus:ring-1 focus:ring-purple-500 cursor-pointer capitalize">
           <option value="all">Todos los Equipos</option>
           {{ $uniqueTeamsMobile := slice }}
-          {{ range .Site.Data.teams }}
+          {{ range hugo.Data.teams }}
             {{ $teamKey := printf "%s|%s" (lower .category) (lower .gender) }}
             {{ $teamDisplay := printf "%s %s" .category .gender }}
             {{ if not (in $uniqueTeamsMobile $teamKey) }}
@@ -163,8 +163,8 @@
         <!-- Club Info -->
         <div class="md:col-span-1">
           <div class="flex items-center gap-3 mb-4">
-            <img src="{{ .Site.Data.club.logo | relURL }}" alt="{{ .Site.Data.club.name }}" class="h-10 w-10 rounded-full object-cover ring-2 ring-purple-500"/>
-            <span class="font-sports text-xl text-white font-bold tracking-wider">{{ upper .Site.Data.club.name }}</span>
+            <img src="{{ hugo.Data.club.logo | relURL }}" alt="{{ hugo.Data.club.name }}" class="h-10 w-10 rounded-full object-cover ring-2 ring-purple-500"/>
+            <span class="font-sports text-xl text-white font-bold tracking-wider">{{ upper hugo.Data.club.name }}</span>
           </div>
           <p class="text-sm text-slate-400 leading-relaxed mb-4">
             Formación, competición y pasión por el baloncesto desde categorías de cantera hasta Senior.
@@ -190,7 +190,7 @@
               <span class="text-purple-400 font-bold">📍</span> Pabellón Juan Antonio Samaranch
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-purple-400 font-bold">🏠</span> {{ .Site.Data.club.venue_address }}
+              <span class="text-purple-400 font-bold">🏠</span> {{ hugo.Data.club.venue_address }}
             </li>
             <li class="flex items-start gap-2">
               <span class="text-purple-400 font-bold">🏀</span> Sáb - Dom: Jornadas de Liga
@@ -201,7 +201,7 @@
       </div>
 
       <div class="border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
-        <p>&copy; {{ now.Format "2006" }} {{ .Site.Data.club.name }}. Todos los derechos reservados.</p>
+        <p>&copy; {{ now.Format "2006" }} {{ hugo.Data.club.name }}. Todos los derechos reservados.</p>
         <p class="mt-2 sm:mt-0">Diseñado con tecnología Hugo & Tailwind CSS</p>
       </div>
     </div>

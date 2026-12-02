@@ -1,7 +1,7 @@
 {{/* Classification partial */}}
 {{ $category := .Site.Params.currentCategory | default (index .Site.Params.categories 0) }}
 {{ $gender := .Site.Params.currentGender | default (index .Site.Params.genders 0) }}
-{{ $matchingLeagues := where (where .Site.Data.classification "category" $category) "gender" $gender }}
+{{ $matchingLeagues := where (where hugo.Data.classification "category" $category) "gender" $gender }}
 {{ $league := index $matchingLeagues 0 }}
 {{ if $league }}
 <table>

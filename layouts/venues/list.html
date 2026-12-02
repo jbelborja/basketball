@@ -6,7 +6,7 @@
     <div>
       <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Guía de Canchas y Ubicaciones</span>
       <h1 class="font-sports text-3xl sm:text-5xl text-white font-bold uppercase tracking-tight">Instalaciones & Pabellones</h1>
-      <p class="text-slate-400 text-sm mt-1">Ubicaciones oficiales con mapa de Google Maps para todos los partidos del {{ .Site.Data.club.name }}.</p>
+      <p class="text-slate-400 text-sm mt-1">Ubicaciones oficiales con mapa de Google Maps para todos los partidos del {{ hugo.Data.club.name }}.</p>
     </div>
 
     <!-- SEARCH BAR -->
@@ -17,7 +17,7 @@
 
   <!-- VENUES GRID -->
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="venues-grid">
-    {{ range .Site.Data.venues }}
+    {{ range hugo.Data.venues }}
     <div class="venue-card bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-3xl p-6 transition-all duration-300 shadow-xl flex flex-col justify-between group hover:-translate-y-1" data-venue-text="{{ .title }} {{ .address }}">
       
       <div class="space-y-4">

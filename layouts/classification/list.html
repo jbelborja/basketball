@@ -6,13 +6,13 @@
     <div>
       <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Liga Regional Oficial</span>
       <h1 class="font-sports text-3xl sm:text-5xl text-white font-bold uppercase tracking-tight">Tabla de Clasificación</h1>
-      <p class="text-slate-400 text-sm mt-1">Consulta las posiciones oficiales, victorias, derrotas y dinámica de los grupos del {{ .Site.Data.club.name }}.</p>
+      <p class="text-slate-400 text-sm mt-1">Consulta las posiciones oficiales, victorias, derrotas y dinámica de los grupos del {{ hugo.Data.club.name }}.</p>
     </div>
   </div>
 
   <!-- STANDINGS TABLES LIST -->
   <div class="space-y-8">
-    {{ range sort .Site.Data.classification "weight" }}
+    {{ range sort hugo.Data.classification "weight" }}
     <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl transition duration-200" data-category="{{ .category }}" data-gender="{{ .gender }}">
       
       <div class="p-6 border-b border-slate-800 flex flex-wrap items-center justify-between gap-4 bg-slate-950/60">
@@ -52,7 +52,7 @@
           </thead>
           <tbody class="divide-y divide-slate-800/60 font-medium">
             {{ range sort .teams "position" }}
-              <tr class="hover:bg-slate-800/40 transition duration-150 group {{ if in (lower .team) .Site.Data.club.keyword }}bg-purple-500/10 border-l-4 border-l-purple-500{{ end }}">
+              <tr class="hover:bg-slate-800/40 transition duration-150 group {{ if in (lower .team) hugo.Data.club.keyword }}bg-purple-500/10 border-l-4 border-l-purple-500{{ end }}">
                 
                 <!-- Position with medal styling -->
                 <td class="py-4 px-4 text-center">

@@ -126,9 +126,9 @@
           </thead>
           <tbody class="divide-y divide-slate-800/80 font-medium">
             {{ $playerTeam := .Params.team }}
-            {{ $recentMatches := first 3 (where (where .Site.Data.games "status" "Finalizado") "home" $playerTeam) }}
+            {{ $recentMatches := first 3 (where (where hugo.Data.games "status" "Finalizado") "home" $playerTeam) }}
             {{ if not $recentMatches }}
-              {{ $recentMatches = first 3 (where .Site.Data.games "home" $playerTeam) }}
+              {{ $recentMatches = first 3 (where hugo.Data.games "home" $playerTeam) }}
             {{ end }}
             {{ range $recentMatches }}
             <tr class="hover:bg-slate-800/40">

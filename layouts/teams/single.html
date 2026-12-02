@@ -1,7 +1,7 @@
 {{ define "main" }}
-{{ $record := partial "teams/record.html" (dict "slug" .Params.slug "games" .Site.Data.games) }}
-{{ $streak := partial "classification/streak.html" (dict "teamSlug" .Params.slug "leagueTitle" .Params.league_title "games" .Site.Data.games) }}
-{{ $teamClassification := index (where .Site.Data.classification "league_title" .Params.league_title) 0 }}
+{{ $record := partial "teams/record.html" (dict "slug" .Params.slug "games" hugo.Data.games) }}
+{{ $streak := partial "classification/streak.html" (dict "teamSlug" .Params.slug "leagueTitle" .Params.league_title "games" hugo.Data.games) }}
+{{ $teamClassification := index (where hugo.Data.classification "league_title" .Params.league_title) 0 }}
 <div class="space-y-10 max-w-6xl mx-auto">
 
   <!-- BREADCRUMB -->
@@ -48,7 +48,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
           <div class="bg-slate-900/80 border border-slate-800 p-3 rounded-2xl">
             <span class="text-[10px] uppercase font-bold text-slate-500 block">Entrenador</span>
-            <span class="text-sm font-bold text-slate-200">{{ .Params.coach | default .Site.Data.club.coach }}</span>
+            <span class="text-sm font-bold text-slate-200">{{ .Params.coach | default hugo.Data.club.coach }}</span>
           </div>
           <div class="bg-slate-900/80 border border-slate-800 p-3 rounded-2xl">
             <span class="text-[10px] uppercase font-bold text-slate-500 block">Pabellón Local</span>
@@ -87,9 +87,9 @@
       <div class="pt-4 border-t border-slate-800 space-y-3">
         <h4 class="text-xs font-bold uppercase tracking-wider text-purple-400">Próximo Compromiso</h4>
         {{ $teamSlug := .Params.slug }}
-        {{ $nextMatch := index (where (where .Site.Data.games "status" "Próximo") "home_slug" $teamSlug) 0 }}
+        {{ $nextMatch := index (where (where hugo.Data.games "status" "Próximo") "home_slug" $teamSlug) 0 }}
         {{ if not $nextMatch }}
-          {{ $nextMatch = index (where (where .Site.Data.games "status" "Próximo") "away_slug" $teamSlug) 0 }}
+          {{ $nextMatch = index (where (where hugo.Data.games "status" "Próximo") "away_slug" $teamSlug) 0 }}
         {{ end }}
         {{ if $nextMatch }}
         <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
