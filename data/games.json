@@ -11415,44 +11415,6 @@
     "weight": 71020261121111524
   },
   {
-    "id": "game-2026-11-21-colmenar-viejo-colegio-el-prado-benjamin-masculino",
-    "slug": "game-2026-11-21-colmenar-viejo-colegio-el-prado-benjamin-masculino",
-    "date": "2026-11-21",
-    "time": "11:30",
-    "status": "Finalizado",
-    "home": "COLMENAR VIEJO",
-    "home_slug": "colmenar-viejo-benjamin-masculino",
-    "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": 6,
-    "away": "COLEGIO EL PRADO",
-    "away_slug": "colegio-el-prado",
-    "away_logo": "images/teams/rival.png",
-    "away_score": 6,
-    "quarters": {
-      "home": [
-        18,
-        20,
-        19,
-        21
-      ],
-      "away": [
-        15,
-        18,
-        22,
-        19
-      ]
-    },
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "category": "Benjamín",
-    "gender": "masculino",
-    "league_title": "Benj Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 4",
-    "mvp": "-",
-    "weight": 71020261121113040
-  },
-  {
     "id": "game-2026-11-28-colmenar-viejo-buen-consejo-benjamin-masculino",
     "slug": "game-2026-11-28-colmenar-viejo-buen-consejo-benjamin-masculino",
     "date": "2026-11-28",
@@ -11527,6 +11489,44 @@
     "league_title": "Benj Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 4",
     "mvp": "-",
     "weight": 71020261128130005
+  },
+  {
+    "id": "game-2026-12-11-colmenar-viejo-colegio-el-prado-benjamin-masculino",
+    "slug": "game-2026-12-11-colmenar-viejo-colegio-el-prado-benjamin-masculino",
+    "date": "2026-12-11",
+    "time": "18:30",
+    "status": "Finalizado",
+    "home": "COLMENAR VIEJO",
+    "home_slug": "colmenar-viejo-benjamin-masculino",
+    "home_logo": "images/teams/cbcolmenar.png",
+    "home_score": 6,
+    "away": "COLEGIO EL PRADO",
+    "away_slug": "colegio-el-prado",
+    "away_logo": "images/teams/rival.png",
+    "away_score": 6,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
+    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
+    "venue_title": "JUAN ANTONIO SAMARANCH",
+    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "category": "Benjamín",
+    "gender": "masculino",
+    "league_title": "Benj Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 4",
+    "mvp": "-",
+    "weight": 71020261211183003
   },
   {
     "id": "game-2026-12-11-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino",
