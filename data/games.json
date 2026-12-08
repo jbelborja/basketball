@@ -307,7 +307,7 @@
     "id": "game-2026-12-20-baloncesto-aristos-a-colmenar-viejo-senior-masculino",
     "slug": "game-2026-12-20-baloncesto-aristos-a-colmenar-viejo-senior-masculino",
     "date": "2026-12-20",
-    "time": "",
+    "time": "19:45",
     "status": "Próximo",
     "home": "BALONCESTO ARISTOS A",
     "home_slug": "baloncesto-aristos-a",
@@ -326,7 +326,7 @@
     "gender": "masculino",
     "league_title": "Liga Ginos Masculina PLATA - PRIMERA FASE - GRUPO PAR",
     "mvp": "-",
-    "weight": 11020261220000042
+    "weight": 11020261220194542
   },
   {
     "id": "game-2027-01-10-colmenar-viejo-coslada-c-b-serracines-senior-masculino",
@@ -986,7 +986,7 @@
     "id": "game-2026-12-20-colmenar-viejo-a-c-d-v-senior-masculino",
     "slug": "game-2026-12-20-colmenar-viejo-a-c-d-v-senior-masculino",
     "date": "2026-12-20",
-    "time": "",
+    "time": "13:15",
     "status": "Próximo",
     "home": "COLMENAR VIEJO A",
     "home_slug": "colmenar-viejo-a-senior-masculino",
@@ -997,15 +997,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Senior",
     "gender": "masculino",
     "league_title": "Liga Ginos Masculina ORO - PRIMERA FASE - GRUPO PAR",
     "mvp": "-",
-    "weight": 11120261220000014
+    "weight": 11120261220131514
   },
   {
     "id": "game-2027-01-10-veritas-pozuelo-colmenar-viejo-a-senior-masculino",
@@ -1678,7 +1678,7 @@
     "id": "game-2026-12-19-veritas-pozuelo-colmenar-viejo-a-senior-femenino",
     "slug": "game-2026-12-19-veritas-pozuelo-colmenar-viejo-a-senior-femenino",
     "date": "2026-12-19",
-    "time": "18:00",
+    "time": "20:00",
     "status": "Próximo",
     "home": "VERITAS POZUELO",
     "home_slug": "veritas-pozuelo",
@@ -1697,7 +1697,7 @@
     "gender": "femenino",
     "league_title": "Liga VIPS Femenina - PRIMERA FASE - GRUPO PAR",
     "mvp": "-",
-    "weight": 12120261219180099
+    "weight": 12120261219200099
   },
   {
     "id": "game-2027-01-16-colmenar-viejo-a-c-b-las-rozas-senior-femenino",
@@ -2207,7 +2207,7 @@
     "id": "game-2026-12-20-moveup-tres-cantos-colmenar-viejo-b-senior-femenino",
     "slug": "game-2026-12-20-moveup-tres-cantos-colmenar-viejo-b-senior-femenino",
     "date": "2026-12-20",
-    "time": "",
+    "time": "13:00",
     "status": "Próximo",
     "home": "MOVEUP TRES CANTOS",
     "home_slug": "moveup-tres-cantos",
@@ -2226,7 +2226,7 @@
     "gender": "femenino",
     "league_title": "Liga Ginos Femenina - PRIMERA FASE - GRUPO IMPAR",
     "mvp": "-",
-    "weight": 12220261220000087
+    "weight": 12220261220130087
   },
   {
     "id": "game-2027-01-10-colmenar-viejo-b-colegio-alameda-de-osuna-senior-femenino",
@@ -3414,7 +3414,7 @@
     "id": "game-2026-12-20-colmenar-viejo-a-c-b-alcorcon-a-junior-masculino",
     "slug": "game-2026-12-20-colmenar-viejo-a-c-b-alcorcon-a-junior-masculino",
     "date": "2026-12-20",
-    "time": "",
+    "time": "11:15",
     "status": "Próximo",
     "home": "COLMENAR VIEJO A",
     "home_slug": "colmenar-viejo-a-junior-masculino",
@@ -3425,15 +3425,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Junior",
     "gender": "masculino",
     "league_title": "Junior Masc. Pref. - PRIMERA 1ª DIVISION - GRUPO 4",
     "mvp": "-",
-    "weight": 31120261220000011
+    "weight": 31120261220111511
   },
   {
     "id": "game-2027-01-17-colmenar-viejo-a-piratas-soto-basket-junior-masculino",
@@ -4156,7 +4156,7 @@
     "id": "game-2027-01-30-c-b-pizarro-blanco-campus-avila-colmenar-viejo-b-junior-masculino",
     "slug": "game-2027-01-30-c-b-pizarro-blanco-campus-avila-colmenar-viejo-b-junior-masculino",
     "date": "2027-01-30",
-    "time": "19:00",
+    "time": "17:00",
     "status": "Próximo",
     "home": "C.B. PIZARRO BLANCO CAMPUS ÁVILA",
     "home_slug": "c-b-pizarro-blanco-campus-avila",
@@ -4175,7 +4175,7 @@
     "gender": "masculino",
     "league_title": "Junior Masc. Pref. - PRIMERA 4ª DIVISION - GRUPO 2",
     "mvp": "-",
-    "weight": 31220270130190047
+    "weight": 31220270130170047
   },
   {
     "id": "game-2027-02-07-colmenar-viejo-b-basalcor-rm-junior-masculino",
@@ -5339,7 +5339,7 @@
     "id": "game-2026-12-20-colmenar-viejo-aravaca-basket-c-d-e-junior-femenino",
     "slug": "game-2026-12-20-colmenar-viejo-aravaca-basket-c-d-e-junior-femenino",
     "date": "2026-12-20",
-    "time": "",
+    "time": "09:30",
     "status": "Próximo",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-junior-femenino",
@@ -5350,15 +5350,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Junior",
     "gender": "femenino",
     "league_title": "Junior Fem. Pref. - PRIMERA 2ª DIVISION - GRUPO 5",
     "mvp": "-",
-    "weight": 32020261220000071
+    "weight": 32020261220093071
   },
   {
     "id": "game-2027-01-17-colmenar-viejo-fenix-basket-club-boadilla-junior-femenino",
@@ -5880,7 +5880,7 @@
     "id": "game-2026-12-19-olimpico-64-colmenar-viejo-a-cadete-masculino",
     "slug": "game-2026-12-19-olimpico-64-colmenar-viejo-a-cadete-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "16:00",
     "status": "Próximo",
     "home": "OLIMPICO 64",
     "home_slug": "olimpico-64",
@@ -5899,7 +5899,7 @@
     "gender": "masculino",
     "league_title": "Cadete Masc. Pref. - PRIMERA 1ª DIVISION - GRUPO 4",
     "mvp": "-",
-    "weight": 41120261219000001
+    "weight": 41120261219160001
   },
   {
     "id": "game-2027-01-17-colmenar-viejo-a-buen-consejo-11-cadete-masculino",
@@ -6483,7 +6483,7 @@
     "id": "game-2026-12-19-colmenar-viejo-b-arganzuela-centro-blanco-cadete-masculino",
     "slug": "game-2026-12-19-colmenar-viejo-b-arganzuela-centro-blanco-cadete-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "11:15",
     "status": "Próximo",
     "home": "COLMENAR VIEJO B",
     "home_slug": "colmenar-viejo-b-cadete-masculino",
@@ -6494,15 +6494,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Cadete",
     "gender": "masculino",
     "league_title": "Cadete Masc. Pref. - PRIMERA 3ª DIVISION - GRUPO 3",
     "mvp": "-",
-    "weight": 41220261219000090
+    "weight": 41220261219111590
   },
   {
     "id": "game-2027-01-16-triple-chamberi-colmenar-viejo-b-cadete-masculino",
@@ -7121,10 +7121,10 @@
     "weight": 41320261212133087
   },
   {
-    "id": "game-2026-12-19-estudio-b-colmenar-viejo-c-cadete-masculino",
-    "slug": "game-2026-12-19-estudio-b-colmenar-viejo-c-cadete-masculino",
-    "date": "2026-12-19",
-    "time": "",
+    "id": "game-2026-12-14-estudio-b-colmenar-viejo-c-cadete-masculino",
+    "slug": "game-2026-12-14-estudio-b-colmenar-viejo-c-cadete-masculino",
+    "date": "2026-12-14",
+    "time": "19:30",
     "status": "Próximo",
     "home": "ESTUDIO B",
     "home_slug": "estudio-b",
@@ -7143,7 +7143,7 @@
     "gender": "masculino",
     "league_title": "Cadete Masc. Pref. - PRIMERA 3ª DIVISION - GRUPO 3",
     "mvp": "-",
-    "weight": 41320261219000087
+    "weight": 41320261214193006
   },
   {
     "id": "game-2027-01-16-colmenar-viejo-c-baloncesto-paracuellos-azul-cadete-masculino",
@@ -8268,7 +8268,7 @@
     "id": "game-2026-12-19-colmenar-viejo-a-c-d-v-infantil-masculino",
     "slug": "game-2026-12-19-colmenar-viejo-a-c-d-v-infantil-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "09:30",
     "status": "Próximo",
     "home": "COLMENAR VIEJO A",
     "home_slug": "colmenar-viejo-a-infantil-masculino",
@@ -8279,15 +8279,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Infantil",
     "gender": "masculino",
     "league_title": "Infantil Masc. Pref. - PRIMERA 1ª DIVISION - GRUPO 4",
     "mvp": "-",
-    "weight": 51120261219000088
+    "weight": 51120261219093088
   },
   {
     "id": "game-2027-01-16-san-agustin-del-guadalix-colmenar-viejo-a-infantil-masculino",
@@ -9386,7 +9386,7 @@
     "id": "game-2026-12-19-colmenar-viejo-humanitas-c-d-e-infantil-femenino",
     "slug": "game-2026-12-19-colmenar-viejo-humanitas-c-d-e-infantil-femenino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "13:00",
     "status": "Próximo",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-infantil-femenino",
@@ -9397,15 +9397,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Infantil",
     "gender": "femenino",
     "league_title": "Infantil Fem. 1ºaño - PRIMERA FASE - GRUPO 14",
     "mvp": "-",
-    "weight": 52020261219000007
+    "weight": 52020261219130007
   },
   {
     "id": "game-2027-01-16-colmenar-viejo-pilaristas-infantil-femenino",
@@ -10194,7 +10194,7 @@
     "id": "game-2026-12-19-colmenar-viejo-blanco-c-b-getafe-b-alevin-masculino",
     "slug": "game-2026-12-19-colmenar-viejo-blanco-c-b-getafe-b-alevin-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "11:15",
     "status": "Próximo",
     "home": "COLMENAR VIEJO BLANCO",
     "home_slug": "colmenar-viejo-blanco-alevin-masculino",
@@ -10205,21 +10205,21 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Alevín",
     "gender": "masculino",
     "league_title": "Alv Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 9",
     "mvp": "-",
-    "weight": 61020261219000049
+    "weight": 61020261219111549
   },
   {
     "id": "game-2026-12-19-movistar-estudiantes-niang-colmenar-viejo-negro-alevin-masculino",
     "slug": "game-2026-12-19-movistar-estudiantes-niang-colmenar-viejo-negro-alevin-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "13:00",
     "status": "Próximo",
     "home": "MOVISTAR ESTUDIANTES NIANG",
     "home_slug": "movistar-estudiantes-niang",
@@ -10230,15 +10230,15 @@
     "away_logo": "images/teams/cbcolmenar.png",
     "away_score": null,
     "quarters": null,
-    "venue": "MOVISTAR ACADEMY MAGARIÑOS, PABELLON SERRANO, 129, Madrid",
-    "venue_slug": "movistar-academy-magarinos-pabellon-serrano-129-madrid",
-    "venue_title": "MOVISTAR ACADEMY MAGARIÑOS",
-    "venue_address": "PABELLON SERRANO, 129, Madrid",
+    "venue": "LA NEVERA, PABELLON (PISTA 1) SERRANO, 129, Madrid",
+    "venue_slug": "la-nevera-pabellon-pista-1-serrano-129-madrid",
+    "venue_title": "LA NEVERA",
+    "venue_address": "PABELLON (PISTA 1) SERRANO, 129, Madrid",
     "category": "Alevín",
     "gender": "masculino",
     "league_title": "Alv Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 9",
     "mvp": "-",
-    "weight": 61020261219000018
+    "weight": 61020261219130018
   },
   {
     "id": "game-2027-01-16-arroyomolinos-c-b-a-colmenar-viejo-alevin-masculino",
@@ -10938,7 +10938,7 @@
     "id": "game-2026-12-19-uros-de-rivas-b-colmenar-viejo-alevin-femenino",
     "slug": "game-2026-12-19-uros-de-rivas-b-colmenar-viejo-alevin-femenino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "11:00",
     "status": "Próximo",
     "home": "UROS DE RIVAS `B´",
     "home_slug": "uros-de-rivas-b",
@@ -10957,13 +10957,13 @@
     "gender": "femenino",
     "league_title": "Alv Fem 2ºaño LIGA MARCO ALDANY - PLATA - PRIMERA FASE - GRUPO 13",
     "mvp": "-",
-    "weight": 62020261219000054
+    "weight": 62020261219110054
   },
   {
     "id": "game-2026-12-19-colmenar-viejo-buen-consejo-blanco-alevin-femenino",
     "slug": "game-2026-12-19-colmenar-viejo-buen-consejo-blanco-alevin-femenino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "13:00",
     "status": "Próximo",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-alevin-femenino",
@@ -10974,15 +10974,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Alevín",
     "gender": "femenino",
     "league_title": "Alv Fem 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 8",
     "mvp": "-",
-    "weight": 62020261219000001
+    "weight": 62020261219130001
   },
   {
     "id": "game-2027-01-16-colmenar-viejo-parla-basquet-2015-alevin-femenino",
@@ -11632,7 +11632,7 @@
     "id": "game-2026-12-19-colmenar-viejo-virgen-de-mirasierra-benjamin-masculino",
     "slug": "game-2026-12-19-colmenar-viejo-virgen-de-mirasierra-benjamin-masculino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "09:30",
     "status": "Próximo",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-benjamin-masculino",
@@ -11643,15 +11643,15 @@
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
-    "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
-    "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
-    "venue_title": "JUAN ANTONIO SAMARANCH",
-    "venue_address": "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
+    "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
+    "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
+    "venue_title": "LORENZO RICO",
+    "venue_address": "PABELLON HUERTAS, 55, Colmenar Viejo",
     "category": "Benjamín",
     "gender": "masculino",
     "league_title": "Benj Mas 1ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 4",
     "mvp": "-",
-    "weight": 71020261219000044
+    "weight": 71020261219093044
   },
   {
     "id": "game-2027-01-16-colmenar-viejo-madrid-fsm-c-d-b-benjamin-masculino",
@@ -11934,7 +11934,7 @@
     "id": "game-2026-12-19-innova-tsn-leganes-colmenar-viejo-benjamin-femenino",
     "slug": "game-2026-12-19-innova-tsn-leganes-colmenar-viejo-benjamin-femenino",
     "date": "2026-12-19",
-    "time": "",
+    "time": "09:00",
     "status": "Próximo",
     "home": "INNOVA-TSN LEGANÉS",
     "home_slug": "innova-tsn-leganes",
@@ -11953,7 +11953,7 @@
     "gender": "femenino",
     "league_title": "Benj F.2ºaño LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 6",
     "mvp": "-",
-    "weight": 72020261219000077
+    "weight": 72020261219090077
   },
   {
     "id": "game-2026-12-20-liceo-frances-nico-colmenar-viejo-benjamin-femenino",

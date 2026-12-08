@@ -1,7 +1,7 @@
 ---
 title: "ESTUDIO B VS COLMENAR VIEJO C"
-date: 2026-12-19T00:00:00
-time: ""
+date: 2026-12-14T19:30:00
+time: "19:30"
 team1: "ESTUDIO B"
 team1_slug: "estudio-b"
 team1_logo: "images/teams/rival.png"
@@ -18,9 +18,9 @@ venue_address: "PABELLON VALDELINARES, 7, Aravaca"
 category: "Cadete"
 gender: "masculino"
 league_title: "Cadete Masc. Pref. - PRIMERA 3\u00aa DIVISION - GRUPO 3"
-uid: "game-2026-12-19-estudio-b-colmenar-viejo-c-cadete-masculino"
-slug: "game-2026-12-19-estudio-b-colmenar-viejo-c-cadete-masculino"
-weight: 41320261219000087
+uid: "game-2026-12-14-estudio-b-colmenar-viejo-c-cadete-masculino"
+slug: "game-2026-12-14-estudio-b-colmenar-viejo-c-cadete-masculino"
+weight: 41320261214193006
 ---
 
 Encuentro correspondiente a la categoría Cadete (masculino) entre **ESTUDIO B** y **COLMENAR VIEJO C**.

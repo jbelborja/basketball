@@ -6,7 +6,7 @@
     "raw_venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo",
-    "matches_count": 210
+    "matches_count": 201
   },
   {
     "slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
@@ -15,7 +15,7 @@
     "raw_venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo",
-    "matches_count": 14
+    "matches_count": 23
   },
   {
     "slug": "liceo-frances-pabellon-colegio-avda-de-los-madronos-frente-n-42-madrid",
@@ -114,15 +114,6 @@
     "raw_venue": "MIRASUR, PABELLON COLEGIO PABLO GARGALLO, 1, Pinto",
     "maps_embed": "https://maps.google.com/maps?q=MIRASUR%2C%20PABELLON%20COLEGIO%20PABLO%20GARGALLO%2C%201%2C%20Pinto&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=MIRASUR%2C%20PABELLON%20COLEGIO%20PABLO%20GARGALLO%2C%201%2C%20Pinto",
-    "matches_count": 3
-  },
-  {
-    "slug": "movistar-academy-magarinos-pabellon-serrano-129-madrid",
-    "title": "MOVISTAR ACADEMY MAGARIÑOS",
-    "address": "PABELLON SERRANO, 129, Madrid",
-    "raw_venue": "MOVISTAR ACADEMY MAGARIÑOS, PABELLON SERRANO, 129, Madrid",
-    "maps_embed": "https://maps.google.com/maps?q=MOVISTAR%20ACADEMY%20MAGARI%C3%91OS%2C%20PABELLON%20SERRANO%2C%20129%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=MOVISTAR%20ACADEMY%20MAGARI%C3%91OS%2C%20PABELLON%20SERRANO%2C%20129%2C%20Madrid",
     "matches_count": 3
   },
   {
@@ -321,6 +312,15 @@
     "raw_venue": "LOS ALMENDROS, PABELLON AIGUES TORTES, S/N, Rivas-Vaciamadrid",
     "maps_embed": "https://maps.google.com/maps?q=LOS%20ALMENDROS%2C%20PABELLON%20AIGUES%20TORTES%2C%20S/N%2C%20Rivas-Vaciamadrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=LOS%20ALMENDROS%2C%20PABELLON%20AIGUES%20TORTES%2C%20S/N%2C%20Rivas-Vaciamadrid",
+    "matches_count": 2
+  },
+  {
+    "slug": "movistar-academy-magarinos-pabellon-serrano-129-madrid",
+    "title": "MOVISTAR ACADEMY MAGARIÑOS",
+    "address": "PABELLON SERRANO, 129, Madrid",
+    "raw_venue": "MOVISTAR ACADEMY MAGARIÑOS, PABELLON SERRANO, 129, Madrid",
+    "maps_embed": "https://maps.google.com/maps?q=MOVISTAR%20ACADEMY%20MAGARI%C3%91OS%2C%20PABELLON%20SERRANO%2C%20129%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=MOVISTAR%20ACADEMY%20MAGARI%C3%91OS%2C%20PABELLON%20SERRANO%2C%20129%2C%20Madrid",
     "matches_count": 2
   },
   {
@@ -870,6 +870,15 @@
     "raw_venue": "LA MASO, PISTA EXTERIOR Calle de La Masó, 80, Madrid",
     "maps_embed": "https://maps.google.com/maps?q=LA%20MASO%2C%20PISTA%20EXTERIOR%20Calle%20de%20La%20Mas%C3%B3%2C%2080%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=LA%20MASO%2C%20PISTA%20EXTERIOR%20Calle%20de%20La%20Mas%C3%B3%2C%2080%2C%20Madrid",
+    "matches_count": 1
+  },
+  {
+    "slug": "la-nevera-pabellon-pista-1-serrano-129-madrid",
+    "title": "LA NEVERA",
+    "address": "PABELLON (PISTA 1) SERRANO, 129, Madrid",
+    "raw_venue": "LA NEVERA, PABELLON (PISTA 1) SERRANO, 129, Madrid",
+    "maps_embed": "https://maps.google.com/maps?q=LA%20NEVERA%2C%20PABELLON%20%28PISTA%201%29%20SERRANO%2C%20129%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=LA%20NEVERA%2C%20PABELLON%20%28PISTA%201%29%20SERRANO%2C%20129%2C%20Madrid",
     "matches_count": 1
   },
   {

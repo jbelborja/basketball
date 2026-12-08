@@ -1,7 +1,7 @@
 ---
 title: "VERITAS POZUELO VS COLMENAR VIEJO A"
-date: 2026-12-19T18:00:00
-time: "18:00"
+date: 2026-12-19T20:00:00
+time: "20:00"
 team1: "VERITAS POZUELO"
 team1_slug: "veritas-pozuelo"
 team1_logo: "images/teams/rival.png"
@@ -20,7 +20,7 @@ gender: "femenino"
 league_title: "Liga VIPS Femenina - PRIMERA FASE - GRUPO PAR"
 uid: "game-2026-12-19-veritas-pozuelo-colmenar-viejo-a-senior-femenino"
 slug: "game-2026-12-19-veritas-pozuelo-colmenar-viejo-a-senior-femenino"
-weight: 12120261219180099
+weight: 12120261219200099
 ---
 
 Encuentro correspondiente a la categoría Senior (femenino) entre **VERITAS POZUELO** y **COLMENAR VIEJO A**.
