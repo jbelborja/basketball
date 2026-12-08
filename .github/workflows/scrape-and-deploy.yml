@@ -46,7 +46,8 @@ jobs:
             echo "No hay cambios en los datos. Continuando con el despliegue..."
           else
             git commit -m "auto: Actualización de datos FBM [skip ci]"
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
