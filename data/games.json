@@ -2529,33 +2529,20 @@
     "weight": 12220270404000009
   },
   {
-    "id": "game-2026-10-18-mejorada-2012-c-b-colmenar-viejo-sub-22-masculino",
-    "slug": "game-2026-10-18-mejorada-2012-c-b-colmenar-viejo-sub-22-masculino",
+    "id": "game-2026-10-18-retirado-mejorada-2012-c-b-colmenar-viejo-sub-22-masculino",
+    "slug": "game-2026-10-18-retirado-mejorada-2012-c-b-colmenar-viejo-sub-22-masculino",
     "date": "2026-10-18",
     "time": "10:00",
-    "status": "Finalizado",
-    "home": "MEJORADA 2012 C.B.",
-    "home_slug": "mejorada-2012-c-b",
+    "status": "Próximo",
+    "home": "(RETIRADO) MEJORADA 2012 C.B.",
+    "home_slug": "retirado-mejorada-2012-c-b",
     "home_logo": "images/teams/rival.png",
-    "home_score": 48,
+    "home_score": null,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-sub-22-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": 95,
-    "quarters": {
-      "home": [
-        18,
-        20,
-        19,
-        21
-      ],
-      "away": [
-        15,
-        18,
-        22,
-        19
-      ]
-    },
+    "away_score": null,
+    "quarters": null,
     "venue": "MEJORADA, PABELLON MPAL. JOAN MIRO, S/N, Mejorada del Campo",
     "venue_slug": "mejorada-pabellon-mpal-joan-miro-s-n-mejorada-del-campo",
     "venue_title": "MEJORADA",
@@ -2564,7 +2551,7 @@
     "gender": "masculino",
     "league_title": "Sub 22 Masc. BRONCE - PRIMERA 1ª DIVISION - GRUPO 1",
     "mvp": "-",
-    "weight": 21020261018100062
+    "weight": 21020261018100095
   },
   {
     "id": "game-2026-10-25-colmenar-viejo-buen-consejo-sub-22-masculino",
@@ -2832,8 +2819,8 @@
     "weight": 21020270110000027
   },
   {
-    "id": "game-2027-01-17-colmenar-viejo-mejorada-2012-c-b-sub-22-masculino",
-    "slug": "game-2027-01-17-colmenar-viejo-mejorada-2012-c-b-sub-22-masculino",
+    "id": "game-2027-01-17-colmenar-viejo-retirado-mejorada-2012-c-b-sub-22-masculino",
+    "slug": "game-2027-01-17-colmenar-viejo-retirado-mejorada-2012-c-b-sub-22-masculino",
     "date": "2027-01-17",
     "time": "",
     "status": "Próximo",
@@ -2841,8 +2828,8 @@
     "home_slug": "colmenar-viejo-sub-22-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
     "home_score": null,
-    "away": "MEJORADA 2012 C.B.",
-    "away_slug": "mejorada-2012-c-b",
+    "away": "(RETIRADO) MEJORADA 2012 C.B.",
+    "away_slug": "retirado-mejorada-2012-c-b",
     "away_logo": "images/teams/rival.png",
     "away_score": null,
     "quarters": null,
@@ -2854,7 +2841,7 @@
     "gender": "masculino",
     "league_title": "Sub 22 Masc. BRONCE - PRIMERA 1ª DIVISION - GRUPO 1",
     "mvp": "-",
-    "weight": 21020270117000010
+    "weight": 21020270117000094
   },
   {
     "id": "game-2027-01-24-buen-consejo-colmenar-viejo-sub-22-masculino",
