@@ -11486,11 +11486,11 @@
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-benjamin-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": 6,
+    "home_score": 18,
     "away": "COLEGIO EL PRADO",
     "away_slug": "colegio-el-prado",
     "away_logo": "images/teams/rival.png",
-    "away_score": 6,
+    "away_score": 35,
     "quarters": {
       "home": [
         18,
@@ -11520,16 +11520,29 @@
     "slug": "game-2026-12-11-madrid-fsm-c-d-b-colmenar-viejo-benjamin-masculino",
     "date": "2026-12-11",
     "time": "19:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "MADRID FSM C.D.B.",
     "home_slug": "madrid-fsm-c-d-b",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 24,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 21,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "COLEGIO MADRID FUNDACION SANTA MARIA AVDA. DE LOS MADROÑOS esquina C/ JOSELITO, Madrid",
     "venue_slug": "colegio-madrid-fundacion-santa-maria-avda-de-los-madronos-esquina-c-joselito-madrid",
     "venue_title": "COLEGIO MADRID FUNDACION SANTA MARIA AVDA. DE LOS MADROÑOS esquina C/ JOSELITO",

@@ -1,16 +1,16 @@
 ---
-title: "MADRID FSM C.D.B. VS COLMENAR VIEJO"
+title: "MADRID FSM C.D.B. 24 - 21 COLMENAR VIEJO"
 date: 2026-12-11T19:30:00
 time: "19:30"
 team1: "MADRID FSM C.D.B."
 team1_slug: "madrid-fsm-c-d-b"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 24
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 21
+status: "Finalizado"
 venue: "COLEGIO MADRID FUNDACION SANTA MARIA AVDA. DE LOS MADRO\u00d1OS esquina C/ JOSELITO, Madrid"
 venue_slug: "colegio-madrid-fundacion-santa-maria-avda-de-los-madronos-esquina-c-joselito-madrid"
 venue_title: "COLEGIO MADRID FUNDACION SANTA MARIA AVDA. DE LOS MADRO\u00d1OS esquina C/ JOSELITO"
