@@ -42,7 +42,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 1,
+    "losses": 0,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO A del CB Colmenar Viejo en la categoría Senior femenino.",
     "weight": 121384
@@ -106,7 +106,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 1,
+    "losses": 0,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO B del CB Colmenar Viejo en la categoría Junior masculino.",
     "weight": 312502
@@ -122,7 +122,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 1,
+    "losses": 0,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO C del CB Colmenar Viejo en la categoría Junior masculino.",
     "weight": 313338
@@ -185,8 +185,8 @@
     "coach": "Entrenador CB Colmenar",
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
-    "wins": 1,
-    "losses": 0,
+    "wins": 0,
+    "losses": 1,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO C del CB Colmenar Viejo en la categoría Cadete masculino.",
     "weight": 413885
@@ -218,7 +218,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO A del CB Colmenar Viejo en la categoría Infantil masculino.",
     "weight": 511763
@@ -249,8 +249,8 @@
     "coach": "Entrenador CB Colmenar",
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
-    "wins": 0,
-    "losses": 1,
+    "wins": 1,
+    "losses": 0,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Infantil femenino.",
     "weight": 520720
@@ -266,7 +266,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Alevín masculino.",
     "weight": 610770
@@ -281,7 +281,7 @@
     "coach": "Entrenador CB Colmenar",
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO BLANCO del CB Colmenar Viejo en la categoría Alevín masculino.",
@@ -305,6 +305,22 @@
   },
   {
     "name": "COLMENAR VIEJO",
+    "slug": "colmenar-viejo-alevin-femenino-alv-fem-2-ano-liga-marco-aldany-plata-primera-fase-grupo-13",
+    "category": "Alevín",
+    "gender": "femenino",
+    "league_title": "Alv Fem 2ºaño LIGA MARCO ALDANY - PLATA - PRIMERA FASE - GRUPO 13",
+    "logo": "images/teams/cbcolmenar.png",
+    "coach": "Entrenador CB Colmenar",
+    "venue": "Pabellón Juan Antonio Samaranch",
+    "established": 1985,
+    "wins": 0,
+    "losses": 1,
+    "league_position": 1,
+    "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Alevín femenino.",
+    "weight": 620432
+  },
+  {
+    "name": "COLMENAR VIEJO",
     "slug": "colmenar-viejo-alevin-femenino",
     "category": "Alevín",
     "gender": "femenino",
@@ -318,22 +334,6 @@
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Alevín femenino.",
     "weight": 620117
-  },
-  {
-    "name": "COLMENAR VIEJO",
-    "slug": "colmenar-viejo-alevin-femenino-alv-fem-2-ano-liga-marco-aldany-plata-primera-fase-grupo-13",
-    "category": "Alevín",
-    "gender": "femenino",
-    "league_title": "Alv Fem 2ºaño LIGA MARCO ALDANY - PLATA - PRIMERA FASE - GRUPO 13",
-    "logo": "images/teams/cbcolmenar.png",
-    "coach": "Entrenador CB Colmenar",
-    "venue": "Pabellón Juan Antonio Samaranch",
-    "established": 1985,
-    "wins": 0,
-    "losses": 0,
-    "league_position": 1,
-    "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Alevín femenino.",
-    "weight": 620432
   },
   {
     "name": "COLMENAR VIEJO",
@@ -378,7 +378,7 @@
     "venue": "Pabellón Juan Antonio Samaranch",
     "established": 1985,
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "league_position": 1,
     "description": "Equipo COLMENAR VIEJO del CB Colmenar Viejo en la categoría Benjamín femenino.",
     "weight": 720244

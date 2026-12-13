@@ -1,16 +1,16 @@
 ---
-title: "RECUERDO S.A.D. 14 VS COLMENAR VIEJO"
+title: "RECUERDO S.A.D. 14 35 - 40 COLMENAR VIEJO"
 date: 2026-12-12T18:00:00
 time: "18:00"
 team1: "RECUERDO S.A.D. 14"
 team1_slug: "recuerdo-s-a-d-14"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 35
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-infantil-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 40
+status: "Finalizado"
 venue: "RECUERDO, PABELLON COLEGIO PLAZA DUQUE DE PASTRANA, 5, Madrid"
 venue_slug: "recuerdo-pabellon-colegio-plaza-duque-de-pastrana-5-madrid"
 venue_title: "RECUERDO"

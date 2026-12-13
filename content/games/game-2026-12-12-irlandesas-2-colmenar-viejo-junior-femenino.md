@@ -1,16 +1,16 @@
 ---
-title: "IRLANDESAS 2 VS COLMENAR VIEJO"
+title: "IRLANDESAS 2 74 - 39 COLMENAR VIEJO"
 date: 2026-12-12T13:00:00
 time: "13:00"
 team1: "IRLANDESAS 2"
 team1_slug: "irlandesas-2"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 74
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-junior-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 39
+status: "Finalizado"
 venue: "IRLANDESAS, COLEGIO (Semicubierto) BEGONIA, 257, Alcobendas"
 venue_slug: "irlandesas-colegio-semicubierto-begonia-257-alcobendas"
 venue_title: "IRLANDESAS"

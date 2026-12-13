@@ -1,16 +1,16 @@
 ---
-title: "BALONCESTO DAGANZO 12 ISUZU REVEIN VS COLMENAR VIEJO C"
+title: "BALONCESTO DAGANZO 12 ISUZU REVEIN 57 - 40 COLMENAR VIEJO C"
 date: 2026-12-12T13:30:00
 time: "13:30"
 team1: "BALONCESTO DAGANZO 12 ISUZU REVEIN"
 team1_slug: "baloncesto-daganzo-12-isuzu-revein"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 57
 team2: "COLMENAR VIEJO C"
 team2_slug: "colmenar-viejo-c-cadete-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 40
+status: "Finalizado"
 venue: "ANGEL BERZAL, PABELLON CAMINO DE FRESNO, S/N, Daganzo de Arriba"
 venue_slug: "angel-berzal-pabellon-camino-de-fresno-s-n-daganzo-de-arriba"
 venue_title: "ANGEL BERZAL"

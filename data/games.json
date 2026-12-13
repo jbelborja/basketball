@@ -3377,16 +3377,29 @@
     "slug": "game-2026-12-12-parla-basquet-black-colmenar-viejo-a-junior-masculino",
     "date": "2026-12-12",
     "time": "19:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "PARLA BASQUET BLACK",
     "home_slug": "parla-basquet-black",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 69,
     "away": "COLMENAR VIEJO A",
     "away_slug": "colmenar-viejo-a-junior-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 58,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "MIGUEL DELIBES, C.P. FELIPE II, 15 (entrada por Jaime I El Conquistador), Parla",
     "venue_slug": "miguel-delibes-c-p-felipe-ii-15-entrada-por-jaime-i-el-conquistador-parla",
     "venue_title": "MIGUEL DELIBES",
@@ -5302,16 +5315,29 @@
     "slug": "game-2026-12-12-irlandesas-2-colmenar-viejo-junior-femenino",
     "date": "2026-12-12",
     "time": "13:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "IRLANDESAS 2",
     "home_slug": "irlandesas-2",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 74,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-junior-femenino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 39,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "IRLANDESAS, COLEGIO (Semicubierto) BEGONIA, 257, Alcobendas",
     "venue_slug": "irlandesas-colegio-semicubierto-begonia-257-alcobendas",
     "venue_title": "IRLANDESAS",
@@ -6446,16 +6472,29 @@
     "slug": "game-2026-12-12-mejorada-2012-c-b-colmenar-viejo-b-cadete-masculino",
     "date": "2026-12-12",
     "time": "13:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "MEJORADA 2012 C.B.",
     "home_slug": "mejorada-2012-c-b",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 43,
     "away": "COLMENAR VIEJO B",
     "away_slug": "colmenar-viejo-b-cadete-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 79,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "MEJORADA, PABELLON MPAL. JOAN MIRO, S/N, Mejorada del Campo",
     "venue_slug": "mejorada-pabellon-mpal-joan-miro-s-n-mejorada-del-campo",
     "venue_title": "MEJORADA",
@@ -7087,16 +7126,29 @@
     "slug": "game-2026-12-12-baloncesto-daganzo-12-isuzu-revein-colmenar-viejo-c-cadete-masculino",
     "date": "2026-12-12",
     "time": "13:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "BALONCESTO DAGANZO 12 ISUZU REVEIN",
     "home_slug": "baloncesto-daganzo-12-isuzu-revein",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 57,
     "away": "COLMENAR VIEJO C",
     "away_slug": "colmenar-viejo-c-cadete-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 40,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "ANGEL BERZAL, PABELLON CAMINO DE FRESNO, S/N, Daganzo de Arriba",
     "venue_slug": "angel-berzal-pabellon-camino-de-fresno-s-n-daganzo-de-arriba",
     "venue_title": "ANGEL BERZAL",
@@ -7665,16 +7717,29 @@
     "slug": "game-2026-12-12-u-b-femenino-humanes-amarillo-colmenar-viejo-cadete-femenino",
     "date": "2026-12-12",
     "time": "11:15",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "U.B. FEMENINO HUMANES AMARILLO",
     "home_slug": "u-b-femenino-humanes-amarillo",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 81,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-cadete-femenino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 51,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "CAMPOHERMOSO, PABELLON VALDEHONDILLO, 3, Humanes de Madrid",
     "venue_slug": "campohermoso-pabellon-valdehondillo-3-humanes-de-madrid",
     "venue_title": "CAMPOHERMOSO",
@@ -8231,16 +8296,29 @@
     "slug": "game-2026-12-12-estudio-b-colmenar-viejo-a-infantil-masculino",
     "date": "2026-12-12",
     "time": "13:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "ESTUDIO B",
     "home_slug": "estudio-b",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 94,
     "away": "COLMENAR VIEJO A",
     "away_slug": "colmenar-viejo-a-infantil-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 63,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "PACO HERNANDEZ, PABELLON VALDELINARES, 7, Aravaca",
     "venue_slug": "paco-hernandez-pabellon-valdelinares-7-aravaca",
     "venue_title": "PACO HERNANDEZ",
@@ -8796,16 +8874,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-b-opticlass-raices-mostoles-infantil-masculino",
     "date": "2026-12-12",
     "time": "17:45",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO B",
     "home_slug": "colmenar-viejo-b-infantil-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 36,
     "away": "OPTICLASS RAÍCES MÓSTOLES",
     "away_slug": "opticlass-raices-mostoles",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 87,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -9349,16 +9440,29 @@
     "slug": "game-2026-12-12-recuerdo-s-a-d-14-colmenar-viejo-infantil-femenino",
     "date": "2026-12-12",
     "time": "18:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "RECUERDO S.A.D. 14",
     "home_slug": "recuerdo-s-a-d-14",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 35,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-infantil-femenino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 40,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "RECUERDO, PABELLON COLEGIO PLAZA DUQUE DE PASTRANA, 5, Madrid",
     "venue_slug": "recuerdo-pabellon-colegio-plaza-duque-de-pastrana-5-madrid",
     "venue_title": "RECUERDO",
@@ -10082,16 +10186,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-negro-c-b-getafe-b-alevin-masculino",
     "date": "2026-12-12",
     "time": "09:45",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO NEGRO",
     "home_slug": "colmenar-viejo-negro-alevin-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 70,
     "away": "C.B. GETAFE \"B\"",
     "away_slug": "c-b-getafe-b",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 19,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -10107,16 +10224,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-blanco-colegio-el-prado-alevin-masculino",
     "date": "2026-12-12",
     "time": "11:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO BLANCO",
     "home_slug": "colmenar-viejo-blanco-alevin-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 65,
     "away": "COLEGIO EL PRADO",
     "away_slug": "colegio-el-prado",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 40,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -10132,16 +10262,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-ensanche-de-vallecas-b-alevin-masculino",
     "date": "2026-12-12",
     "time": "16:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-alevin-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 57,
     "away": "ENSANCHE DE VALLECAS B",
     "away_slug": "ensanche-de-vallecas-b",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 83,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -10876,16 +11019,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-c-b-las-rozas-a-alevin-femenino",
     "date": "2026-12-12",
     "time": "13:15",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-alevin-femenino-alv-fem-2-ano-liga-marco-aldany-plata-primera-fase-grupo-13",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 42,
     "away": "C.B. LAS ROZAS \"A\"",
     "away_slug": "c-b-las-rozas-a",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 67,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -10901,16 +11057,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-c-d-i-rozasbasket-colegio-zola-las-rozas-alevin-femenino",
     "date": "2026-12-12",
     "time": "16:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-alevin-femenino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 27,
     "away": "C.D.I. ROZASBASKET COLEGIO ZOLA LAS ROZAS",
     "away_slug": "c-d-i-rozasbasket-colegio-zola-las-rozas",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 49,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -11558,16 +11727,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-tres-cantos-b-benjamin-masculino",
     "date": "2026-12-12",
     "time": "09:45",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-benjamin-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 14,
     "away": "TRES CANTOS B",
     "away_slug": "tres-cantos-b",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 43,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -11583,16 +11765,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-mirasur-school-benjamin-masculino",
     "date": "2026-12-12",
     "time": "13:15",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 12,
     "away": "MIRASUR SCHOOL",
     "away_slug": "mirasur-school",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 31,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",
@@ -11910,16 +12105,29 @@
     "slug": "game-2026-12-12-colmenar-viejo-veritas-pozuelo-benjamin-femenino",
     "date": "2026-12-12",
     "time": "11:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO",
     "home_slug": "colmenar-viejo-benjamin-femenino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 8,
     "away": "VERITAS POZUELO",
     "away_slug": "veritas-pozuelo",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 58,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "venue_slug": "juan-antonio-samaranch-cdad-dptva-pista-central-avda-juan-pablo-ii-13-colmenar-viejo",
     "venue_title": "JUAN ANTONIO SAMARANCH",

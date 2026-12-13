@@ -1,16 +1,16 @@
 ---
-title: "PARLA BASQUET BLACK VS COLMENAR VIEJO A"
+title: "PARLA BASQUET BLACK 69 - 58 COLMENAR VIEJO A"
 date: 2026-12-12T19:30:00
 time: "19:30"
 team1: "PARLA BASQUET BLACK"
 team1_slug: "parla-basquet-black"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 69
 team2: "COLMENAR VIEJO A"
 team2_slug: "colmenar-viejo-a-junior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 58
+status: "Finalizado"
 venue: "MIGUEL DELIBES, C.P. FELIPE II, 15 (entrada por Jaime I El Conquistador), Parla"
 venue_slug: "miguel-delibes-c-p-felipe-ii-15-entrada-por-jaime-i-el-conquistador-parla"
 venue_title: "MIGUEL DELIBES"
