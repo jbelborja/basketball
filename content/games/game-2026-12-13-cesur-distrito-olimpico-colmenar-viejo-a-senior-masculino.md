@@ -1,16 +1,16 @@
 ---
-title: "CESUR DISTRITO OLIMPICO VS COLMENAR VIEJO A"
+title: "CESUR DISTRITO OLIMPICO 86 - 67 COLMENAR VIEJO A"
 date: 2026-12-13T18:30:00
 time: "18:30"
 team1: "CESUR DISTRITO OLIMPICO"
 team1_slug: "cesur-distrito-olimpico"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 86
 team2: "COLMENAR VIEJO A"
 team2_slug: "colmenar-viejo-a-senior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 67
+status: "Finalizado"
 venue: "SAN BLAS, PABELLON CIRCULAR CALLE ARCOS DE JALON, 59, Madrid"
 venue_slug: "san-blas-pabellon-circular-calle-arcos-de-jalon-59-madrid"
 venue_title: "SAN BLAS"

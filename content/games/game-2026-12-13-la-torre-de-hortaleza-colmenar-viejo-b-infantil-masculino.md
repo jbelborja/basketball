@@ -1,16 +1,16 @@
 ---
-title: "LA TORRE DE HORTALEZA VS COLMENAR VIEJO B"
+title: "LA TORRE DE HORTALEZA 33 - 37 COLMENAR VIEJO B"
 date: 2026-12-13T11:30:00
 time: "11:30"
 team1: "LA TORRE DE HORTALEZA"
 team1_slug: "la-torre-de-hortaleza"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 33
 team2: "COLMENAR VIEJO B"
 team2_slug: "colmenar-viejo-b-infantil-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 37
+status: "Finalizado"
 venue: "I.E.S. ARTURO SORIA (Descubierto) CALLE SOMONTIN, 59, Madrid"
 venue_slug: "i-e-s-arturo-soria-descubierto-calle-somontin-59-madrid"
 venue_title: "I.E.S. ARTURO SORIA (Descubierto) CALLE SOMONTIN"

@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO C VS MEJORADA 2012 C.B."
+title: "COLMENAR VIEJO C 47 - 51 MEJORADA 2012 C.B."
 date: 2026-12-13T16:00:00
 time: "16:00"
 team1: "COLMENAR VIEJO C"
 team1_slug: "colmenar-viejo-c-junior-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 47
 team2: "MEJORADA 2012 C.B."
 team2_slug: "mejorada-2012-c-b"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 51
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

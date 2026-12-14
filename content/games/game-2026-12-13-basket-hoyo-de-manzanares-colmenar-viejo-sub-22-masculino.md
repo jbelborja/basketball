@@ -1,16 +1,16 @@
 ---
-title: "BASKET HOYO DE MANZANARES VS COLMENAR VIEJO"
+title: "BASKET HOYO DE MANZANARES 57 - 48 COLMENAR VIEJO"
 date: 2026-12-13T17:30:00
 time: "17:30"
 team1: "BASKET HOYO DE MANZANARES"
 team1_slug: "basket-hoyo-de-manzanares"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 57
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-sub-22-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 48
+status: "Finalizado"
 venue: "LAS ERAS, PABELLON LAS ERAS, S/N, Hoyo de Manzanares"
 venue_slug: "las-eras-pabellon-las-eras-s-n-hoyo-de-manzanares"
 venue_title: "LAS ERAS"

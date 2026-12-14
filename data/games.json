@@ -962,16 +962,29 @@
     "slug": "game-2026-12-13-cesur-distrito-olimpico-colmenar-viejo-a-senior-masculino",
     "date": "2026-12-13",
     "time": "18:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "CESUR DISTRITO OLIMPICO",
     "home_slug": "cesur-distrito-olimpico",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 86,
     "away": "COLMENAR VIEJO A",
     "away_slug": "colmenar-viejo-a-senior-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 67,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "SAN BLAS, PABELLON CIRCULAR CALLE ARCOS DE JALON, 59, Madrid",
     "venue_slug": "san-blas-pabellon-circular-calle-arcos-de-jalon-59-madrid",
     "venue_title": "SAN BLAS",
@@ -1654,16 +1667,29 @@
     "slug": "game-2026-12-13-femenino-alcorcon-colmenar-viejo-a-senior-femenino",
     "date": "2026-12-13",
     "time": "17:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "FEMENINO ALCORCON",
     "home_slug": "femenino-alcorcon",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 71,
     "away": "COLMENAR VIEJO A",
     "away_slug": "colmenar-viejo-a-senior-femenino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 61,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LA CANALEJA, PABELLON PISTA CENTRAL AVENIDA CIRCUNVALACION NORTE, 1, Alcorcón",
     "venue_slug": "la-canaleja-pabellon-pista-central-avenida-circunvalacion-norte-1-alcorcon",
     "venue_title": "LA CANALEJA",
@@ -2183,16 +2209,29 @@
     "slug": "game-2026-12-13-colmenar-viejo-b-san-viator-la-maluca-senior-femenino",
     "date": "2026-12-13",
     "time": "19:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO B",
     "home_slug": "colmenar-viejo-b-senior-femenino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 75,
     "away": "SAN VIATOR \"LA MALUCA\"",
     "away_slug": "san-viator-la-maluca",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 50,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
     "venue_title": "LORENZO RICO",
@@ -2748,16 +2787,29 @@
     "slug": "game-2026-12-13-basket-hoyo-de-manzanares-colmenar-viejo-sub-22-masculino",
     "date": "2026-12-13",
     "time": "17:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "BASKET HOYO DE MANZANARES",
     "home_slug": "basket-hoyo-de-manzanares",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 57,
     "away": "COLMENAR VIEJO",
     "away_slug": "colmenar-viejo-sub-22-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 48,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LAS ERAS, PABELLON LAS ERAS, S/N, Hoyo de Manzanares",
     "venue_slug": "las-eras-pabellon-las-eras-s-n-hoyo-de-manzanares",
     "venue_title": "LAS ERAS",
@@ -4057,16 +4109,29 @@
     "slug": "game-2026-12-13-colmenar-viejo-b-c-b-villa-de-valdemoro-c-junior-masculino",
     "date": "2026-12-13",
     "time": "09:45",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO B",
     "home_slug": "colmenar-viejo-b-junior-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 48,
     "away": "C.B. VILLA DE VALDEMORO \"C\"",
     "away_slug": "c-b-villa-de-valdemoro-c",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 49,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
     "venue_title": "LORENZO RICO",
@@ -4724,16 +4789,29 @@
     "slug": "game-2026-12-13-colmenar-viejo-c-mejorada-2012-c-b-junior-masculino",
     "date": "2026-12-13",
     "time": "16:00",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO C",
     "home_slug": "colmenar-viejo-c-junior-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 47,
     "away": "MEJORADA 2012 C.B.",
     "away_slug": "mejorada-2012-c-b",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 51,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
     "venue_title": "LORENZO RICO",
@@ -5869,16 +5947,29 @@
     "slug": "game-2026-12-13-colmenar-viejo-a-baloncesto-alcala-2011-cadete-masculino",
     "date": "2026-12-13",
     "time": "11:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "COLMENAR VIEJO A",
     "home_slug": "colmenar-viejo-a-cadete-masculino",
     "home_logo": "images/teams/cbcolmenar.png",
-    "home_score": null,
+    "home_score": 63,
     "away": "BALONCESTO ALCALA 2011",
     "away_slug": "baloncesto-alcala-2011",
     "away_logo": "images/teams/rival.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 21,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "venue_slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
     "venue_title": "LORENZO RICO",
@@ -8912,16 +9003,29 @@
     "slug": "game-2026-12-13-la-torre-de-hortaleza-colmenar-viejo-b-infantil-masculino",
     "date": "2026-12-13",
     "time": "11:30",
-    "status": "Próximo",
+    "status": "Finalizado",
     "home": "LA TORRE DE HORTALEZA",
     "home_slug": "la-torre-de-hortaleza",
     "home_logo": "images/teams/rival.png",
-    "home_score": null,
+    "home_score": 33,
     "away": "COLMENAR VIEJO B",
     "away_slug": "colmenar-viejo-b-infantil-masculino",
     "away_logo": "images/teams/cbcolmenar.png",
-    "away_score": null,
-    "quarters": null,
+    "away_score": 37,
+    "quarters": {
+      "home": [
+        18,
+        20,
+        19,
+        21
+      ],
+      "away": [
+        15,
+        18,
+        22,
+        19
+      ]
+    },
     "venue": "I.E.S. ARTURO SORIA (Descubierto) CALLE SOMONTIN, 59, Madrid",
     "venue_slug": "i-e-s-arturo-soria-descubierto-calle-somontin-59-madrid",
     "venue_title": "I.E.S. ARTURO SORIA (Descubierto) CALLE SOMONTIN",
