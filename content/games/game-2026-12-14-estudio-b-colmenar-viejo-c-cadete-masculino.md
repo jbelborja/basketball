@@ -1,16 +1,16 @@
 ---
-title: "ESTUDIO B VS COLMENAR VIEJO C"
+title: "ESTUDIO B 54 - 29 COLMENAR VIEJO C"
 date: 2026-12-14T19:30:00
 time: "19:30"
 team1: "ESTUDIO B"
 team1_slug: "estudio-b"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 54
 team2: "COLMENAR VIEJO C"
 team2_slug: "colmenar-viejo-c-cadete-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 29
+status: "Finalizado"
 venue: "PACO HERNANDEZ, PABELLON VALDELINARES, 7, Aravaca"
 venue_slug: "paco-hernandez-pabellon-valdelinares-7-aravaca"
 venue_title: "PACO HERNANDEZ"

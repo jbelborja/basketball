@@ -873,6 +873,15 @@
     "matches_count": 1
   },
   {
+    "slug": "la-nevera-pabellon-pista-2-serrano-129-madrid",
+    "title": "LA NEVERA",
+    "address": "PABELLON (PISTA 2) SERRANO, 129, Madrid",
+    "raw_venue": "LA NEVERA, PABELLON (PISTA 2) SERRANO, 129, Madrid",
+    "maps_embed": "https://maps.google.com/maps?q=LA%20NEVERA%2C%20PABELLON%20%28PISTA%202%29%20SERRANO%2C%20129%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=LA%20NEVERA%2C%20PABELLON%20%28PISTA%202%29%20SERRANO%2C%20129%2C%20Madrid",
+    "matches_count": 1
+  },
+  {
     "slug": "la-nevera-pabellon-pista-1-serrano-129-madrid",
     "title": "LA NEVERA",
     "address": "PABELLON (PISTA 1) SERRANO, 129, Madrid",
@@ -1077,15 +1086,6 @@
     "raw_venue": "PRINCIPE FELIPE, I.E.S. FINISTERRE, 60, Madrid",
     "maps_embed": "https://maps.google.com/maps?q=PRINCIPE%20FELIPE%2C%20I.E.S.%20FINISTERRE%2C%2060%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=PRINCIPE%20FELIPE%2C%20I.E.S.%20FINISTERRE%2C%2060%2C%20Madrid",
-    "matches_count": 1
-  },
-  {
-    "slug": "ramiro-de-maeztu-2-instituto-pista-mini-serrano-129-madrid",
-    "title": "RAMIRO DE MAEZTU 2",
-    "address": "INSTITUTO (Pista mini) SERRANO, 129, Madrid",
-    "raw_venue": "RAMIRO DE MAEZTU 2, INSTITUTO (Pista mini) SERRANO, 129, Madrid",
-    "maps_embed": "https://maps.google.com/maps?q=RAMIRO%20DE%20MAEZTU%202%2C%20INSTITUTO%20%28Pista%20mini%29%20SERRANO%2C%20129%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=RAMIRO%20DE%20MAEZTU%202%2C%20INSTITUTO%20%28Pista%20mini%29%20SERRANO%2C%20129%2C%20Madrid",
     "matches_count": 1
   },
   {
