@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO A VS C.D.V."
+title: "COLMENAR VIEJO A 92 - 44 C.D.V."
 date: 2026-12-19T09:30:00
 time: "09:30"
 team1: "COLMENAR VIEJO A"
 team1_slug: "colmenar-viejo-a-infantil-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 92
 team2: "C.D.V."
 team2_slug: "c-d-v"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 44
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

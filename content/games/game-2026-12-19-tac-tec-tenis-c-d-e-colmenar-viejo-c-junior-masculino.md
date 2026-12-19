@@ -1,16 +1,16 @@
 ---
-title: "TAC-TEC-TENIS C.D.E. VS COLMENAR VIEJO C"
+title: "TAC-TEC-TENIS C.D.E. 59 - 58 COLMENAR VIEJO C"
 date: 2026-12-19T13:00:00
 time: "13:00"
 team1: "TAC-TEC-TENIS C.D.E."
 team1_slug: "tac-tec-tenis-c-d-e"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 59
 team2: "COLMENAR VIEJO C"
 team2_slug: "colmenar-viejo-c-junior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 58
+status: "Finalizado"
 venue: "PABELL\u00d3N PTVO. VEGA RETUENGA CAMINO DE LAS ERAS, 20, Villalbilla"
 venue_slug: "pabellon-ptvo-vega-retuenga-camino-de-las-eras-20-villalbilla"
 venue_title: "PABELL\u00d3N PTVO. VEGA RETUENGA CAMINO DE LAS ERAS"

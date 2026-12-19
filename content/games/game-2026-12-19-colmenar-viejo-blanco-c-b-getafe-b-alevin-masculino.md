@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO BLANCO VS C.B. GETAFE \"B\""
+title: "COLMENAR VIEJO BLANCO 63 - 20 C.B. GETAFE \"B\""
 date: 2026-12-19T11:15:00
 time: "11:15"
 team1: "COLMENAR VIEJO BLANCO"
 team1_slug: "colmenar-viejo-blanco-alevin-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 63
 team2: "C.B. GETAFE \"B\""
 team2_slug: "c-b-getafe-b"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 20
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

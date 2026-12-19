@@ -1,16 +1,16 @@
 ---
-title: "INNOVA-TSN LEGAN\u00c9S VS COLMENAR VIEJO"
+title: "INNOVA-TSN LEGAN\u00c9S 62 - 11 COLMENAR VIEJO"
 date: 2026-12-19T09:00:00
 time: "09:00"
 team1: "INNOVA-TSN LEGAN\u00c9S"
 team1_slug: "innova-tsn-leganes"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 62
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-benjamin-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 11
+status: "Finalizado"
 venue: "CARLOS SASTRE, PABELLON FRANCISCO LARGO CABALLERO, 1, Legan\u00e9s"
 venue_slug: "carlos-sastre-pabellon-francisco-largo-caballero-1-leganes"
 venue_title: "CARLOS SASTRE"

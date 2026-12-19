@@ -1,16 +1,16 @@
 ---
-title: "UROS DE RIVAS `B\u00b4 VS COLMENAR VIEJO"
+title: "UROS DE RIVAS `B\u00b4 79 - 34 COLMENAR VIEJO"
 date: 2026-12-19T11:00:00
 time: "11:00"
 team1: "UROS DE RIVAS `B\u00b4"
 team1_slug: "uros-de-rivas-b"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 79
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-alevin-femenino-alv-fem-2-ano-liga-marco-aldany-plata-primera-fase-grupo-13"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 34
+status: "Finalizado"
 venue: "LOS ALMENDROS, PABELLON AIGUES TORTES, S/N, Rivas-Vaciamadrid"
 venue_slug: "los-almendros-pabellon-aigues-tortes-s-n-rivas-vaciamadrid"
 venue_title: "LOS ALMENDROS"

@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO VS BUEN CONSEJO BLANCO"
+title: "COLMENAR VIEJO 28 - 61 BUEN CONSEJO BLANCO"
 date: 2026-12-19T13:00:00
 time: "13:00"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-alevin-femenino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 28
 team2: "BUEN CONSEJO BLANCO"
 team2_slug: "buen-consejo-blanco"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 61
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

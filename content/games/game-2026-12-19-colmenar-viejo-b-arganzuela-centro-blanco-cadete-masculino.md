@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO B VS ARGANZUELA CENTRO BLANCO"
+title: "COLMENAR VIEJO B 70 - 26 ARGANZUELA CENTRO BLANCO"
 date: 2026-12-19T11:15:00
 time: "11:15"
 team1: "COLMENAR VIEJO B"
 team1_slug: "colmenar-viejo-b-cadete-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 70
 team2: "ARGANZUELA CENTRO BLANCO"
 team2_slug: "arganzuela-centro-blanco"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 26
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

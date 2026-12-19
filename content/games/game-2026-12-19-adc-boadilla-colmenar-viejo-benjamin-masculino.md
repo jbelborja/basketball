@@ -1,16 +1,16 @@
 ---
-title: "ADC BOADILLA VS COLMENAR VIEJO"
+title: "ADC BOADILLA 48 - 43 COLMENAR VIEJO"
 date: 2026-12-19T09:00:00
 time: "09:00"
 team1: "ADC BOADILLA"
 team1_slug: "adc-boadilla"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 48
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-benjamin-masculino-benj-mas-2-ano-liga-marco-aldany-primera-fase-grupo-11"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 43
+status: "Finalizado"
 venue: "ANGEL NIETO, COMPLEJO DPTIVO. MPAL. CRTA. POZUELO-BOADILLA Km. 4, Boadilla del Monte"
 venue_slug: "angel-nieto-complejo-dptivo-mpal-crta-pozuelo-boadilla-km-4-boadilla-del-monte"
 venue_title: "ANGEL NIETO"

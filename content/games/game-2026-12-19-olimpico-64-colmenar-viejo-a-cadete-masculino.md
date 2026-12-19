@@ -1,16 +1,16 @@
 ---
-title: "OLIMPICO 64 VS COLMENAR VIEJO A"
+title: "OLIMPICO 64 81 - 66 COLMENAR VIEJO A"
 date: 2026-12-19T16:00:00
 time: "16:00"
 team1: "OLIMPICO 64"
 team1_slug: "olimpico-64"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 81
 team2: "COLMENAR VIEJO A"
 team2_slug: "colmenar-viejo-a-cadete-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 66
+status: "Finalizado"
 venue: "SAGE 2000, PABELLON ESCALONA, 59, Madrid"
 venue_slug: "sage-2000-pabellon-escalona-59-madrid"
 venue_title: "SAGE 2000"

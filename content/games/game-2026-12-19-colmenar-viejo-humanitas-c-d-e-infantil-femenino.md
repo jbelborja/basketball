@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO VS HUMANITAS C.D.E."
+title: "COLMENAR VIEJO 68 - 17 HUMANITAS C.D.E."
 date: 2026-12-19T13:00:00
 time: "13:00"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-infantil-femenino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 68
 team2: "HUMANITAS C.D.E."
 team2_slug: "humanitas-c-d-e"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 17
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

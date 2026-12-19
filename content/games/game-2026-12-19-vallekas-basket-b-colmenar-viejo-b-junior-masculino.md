@@ -1,16 +1,16 @@
 ---
-title: "VALLEKAS BASKET B VS COLMENAR VIEJO B"
+title: "VALLEKAS BASKET B 66 - 46 COLMENAR VIEJO B"
 date: 2026-12-19T09:15:00
 time: "09:15"
 team1: "VALLEKAS BASKET B"
 team1_slug: "vallekas-basket-b"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 66
 team2: "COLMENAR VIEJO B"
 team2_slug: "colmenar-viejo-b-junior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 46
+status: "Finalizado"
 venue: "ZAZUAR, COLEGIO ZAZUAR, 17, Madrid"
 venue_slug: "zazuar-colegio-zazuar-17-madrid"
 venue_title: "ZAZUAR"

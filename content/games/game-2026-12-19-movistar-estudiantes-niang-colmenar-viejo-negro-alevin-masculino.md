@@ -1,16 +1,16 @@
 ---
-title: "MOVISTAR ESTUDIANTES NIANG VS COLMENAR VIEJO NEGRO"
+title: "MOVISTAR ESTUDIANTES NIANG 47 - 59 COLMENAR VIEJO NEGRO"
 date: 2026-12-19T13:00:00
 time: "13:00"
 team1: "MOVISTAR ESTUDIANTES NIANG"
 team1_slug: "movistar-estudiantes-niang"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 47
 team2: "COLMENAR VIEJO NEGRO"
 team2_slug: "colmenar-viejo-negro-alevin-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 59
+status: "Finalizado"
 venue: "LA NEVERA, PABELLON (PISTA 1) SERRANO, 129, Madrid"
 venue_slug: "la-nevera-pabellon-pista-1-serrano-129-madrid"
 venue_title: "LA NEVERA"
