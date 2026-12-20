@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO VS ARAVACA BASKET C.D.E."
+title: "COLMENAR VIEJO 55 - 34 ARAVACA BASKET C.D.E."
 date: 2026-12-20T09:30:00
 time: "09:30"
 team1: "COLMENAR VIEJO"
 team1_slug: "colmenar-viejo-junior-femenino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 55
 team2: "ARAVACA BASKET C.D.E."
 team2_slug: "aravaca-basket-c-d-e"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 34
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

@@ -1,16 +1,16 @@
 ---
-title: "BALONCESTO ARISTOS A VS COLMENAR VIEJO"
+title: "BALONCESTO ARISTOS A 72 - 49 COLMENAR VIEJO"
 date: 2026-12-20T19:45:00
 time: "19:45"
 team1: "BALONCESTO ARISTOS A"
 team1_slug: "baloncesto-aristos-a"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 72
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-senior-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 49
+status: "Finalizado"
 venue: "ANDRES CASADO, PABELLON AVDA. JUAN CARLOS I, 12, Getafe"
 venue_slug: "andres-casado-pabellon-avda-juan-carlos-i-12-getafe"
 venue_title: "ANDRES CASADO"

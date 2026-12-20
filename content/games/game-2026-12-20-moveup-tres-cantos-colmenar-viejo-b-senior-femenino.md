@@ -1,16 +1,16 @@
 ---
-title: "MOVEUP TRES CANTOS VS COLMENAR VIEJO B"
+title: "MOVEUP TRES CANTOS 51 - 78 COLMENAR VIEJO B"
 date: 2026-12-20T13:00:00
 time: "13:00"
 team1: "MOVEUP TRES CANTOS"
 team1_slug: "moveup-tres-cantos"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 51
 team2: "COLMENAR VIEJO B"
 team2_slug: "colmenar-viejo-b-senior-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 78
+status: "Finalizado"
 venue: "LA LUZ, PABELLON PISTA 3 AVENIDA DE LA LUZ, 6, Tres Cantos"
 venue_slug: "la-luz-pabellon-pista-3-avenida-de-la-luz-6-tres-cantos"
 venue_title: "LA LUZ"

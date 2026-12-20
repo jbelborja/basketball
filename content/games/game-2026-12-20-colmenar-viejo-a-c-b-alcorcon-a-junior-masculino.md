@@ -1,16 +1,16 @@
 ---
-title: "COLMENAR VIEJO A VS C.B. ALCORCON \"A\""
+title: "COLMENAR VIEJO A 51 - 58 C.B. ALCORCON \"A\""
 date: 2026-12-20T11:15:00
 time: "11:15"
 team1: "COLMENAR VIEJO A"
 team1_slug: "colmenar-viejo-a-junior-masculino"
 team1_logo: "images/teams/cbcolmenar.png"
-team1_score: null
+team1_score: 51
 team2: "C.B. ALCORCON \"A\""
 team2_slug: "c-b-alcorcon-a"
 team2_logo: "images/teams/rival.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 58
+status: "Finalizado"
 venue: "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo"
 venue_slug: "lorenzo-rico-pabellon-huertas-55-colmenar-viejo"
 venue_title: "LORENZO RICO"

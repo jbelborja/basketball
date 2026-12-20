@@ -1,16 +1,16 @@
 ---
-title: "LICEO FRANCES NICO VS COLMENAR VIEJO"
+title: "LICEO FRANCES NICO 12 - 13 COLMENAR VIEJO"
 date: 2026-12-20T11:15:00
 time: "11:15"
 team1: "LICEO FRANCES NICO"
 team1_slug: "liceo-frances-nico"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 12
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-benjamin-femenino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 13
+status: "Finalizado"
 venue: "LICEO FRANCES, COLEGIO (Descubierto) AVDA. DE LOS MADRO\u00d1OS frente n\u00ba 42, Madrid"
 venue_slug: "liceo-frances-colegio-descubierto-avda-de-los-madronos-frente-n-42-madrid"
 venue_title: "LICEO FRANCES"

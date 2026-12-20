@@ -1,16 +1,16 @@
 ---
-title: "PARQUE CATALU\u00d1A TORREJ\u00d3N NEGRO VS COLMENAR VIEJO"
+title: "PARQUE CATALU\u00d1A TORREJ\u00d3N NEGRO 53 - 59 COLMENAR VIEJO"
 date: 2026-12-20T10:00:00
 time: "10:00"
 team1: "PARQUE CATALU\u00d1A TORREJ\u00d3N NEGRO"
 team1_slug: "parque-cataluna-torrejon-negro"
 team1_logo: "images/teams/rival.png"
-team1_score: null
+team1_score: 53
 team2: "COLMENAR VIEJO"
 team2_slug: "colmenar-viejo-sub-22-masculino"
 team2_logo: "images/teams/cbcolmenar.png"
-team2_score: null
-status: "Pr\u00f3ximo"
+team2_score: 59
+status: "Finalizado"
 venue: "PARQUE DE CATALU\u00d1A, CLUB DEPORTIVO CALLE HILADOS, 2, Torrej\u00f3n de Ardoz"
 venue_slug: "parque-de-cataluna-club-deportivo-calle-hilados-2-torrejon-de-ardoz"
 venue_title: "PARQUE DE CATALU\u00d1A"
