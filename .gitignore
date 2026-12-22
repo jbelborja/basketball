@@ -1,4 +1,12 @@
-# Hugo build output
+# Expo & build outputs
+.expo/
+dist/
+web-build/
+.env
+*.jks
+google-services.json
+
+# Hugo build output (legacy)
 public/
 resources/_gen/
 .hugo_build.lock

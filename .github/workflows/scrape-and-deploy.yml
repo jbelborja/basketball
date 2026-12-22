@@ -2,7 +2,7 @@ name: Extracción FBM y Despliegue
 
 on:
   schedule:
-    # Ejecución semanal: Todos los lunes a las 19:00 UTC
+    # Ejecución diaria a las 19:00 UTC
     - cron: '0 19 * * *'
   workflow_dispatch:
     # Permite ejecución manual bajo demanda
@@ -55,20 +55,10 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
-      - name: Compilar estilos CSS
+      - name: Instalar dependencias y compilar Expo Web
         run: |
           npm ci
-          npm run build:css
-
-      - name: Configurar Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: '0.171.0'
-          extended: true
-
-      - name: Compilar sitio web con Hugo
-        run: |
-          hugo --minify
+          npm run build:web
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v6
@@ -76,7 +66,7 @@ jobs:
       - name: Subir artefacto de GitHub Pages
         uses: actions/upload-pages-artifact@v5
         with:
-          path: './public'
+          path: './dist'
 
   deploy:
     needs: scrape-and-build

@@ -1,10 +1,9 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  presets: [require('@jbelborja/expo-kit/tailwind-preset')],
   content: [
-    "./content/**/*.{html,md}",
-    "./layouts/**/*.{html,md}",
-    "./themes/my-basketball-theme/layouts/**/*.{html,md}",
-    "./static/**/*.js"
+    './App.{js,jsx,ts,tsx}',
+    './src/**/*.{js,jsx,ts,tsx}',
   ],
   theme: {
     extend: {
@@ -33,9 +32,9 @@ module.exports = {
         accent: {
           500: '#d4a72c',
           600: '#b8891e',
-        }
-      }
+        },
+      },
     },
   },
   plugins: [],
-}
+};
