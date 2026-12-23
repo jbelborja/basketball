@@ -1,7 +1,7 @@
 ---
 title: "EL VALLE C.D. \"B\" VS COLMENAR VIEJO"
-date: 2027-01-16T00:00:00
-time: ""
+date: 2027-01-16T16:30:00
+time: "16:30"
 team1: "EL VALLE C.D. \"B\""
 team1_slug: "el-valle-c-d-b"
 team1_logo: "images/teams/rival.png"
@@ -20,7 +20,7 @@ gender: "femenino"
 league_title: "Alv Fem 1\u00baa\u00f1o LIGA MARCO ALDANY - PRIMERA FASE - GRUPO 8"
 uid: "game-2027-01-16-el-valle-c-d-b-colmenar-viejo-alevin-femenino"
 slug: "game-2027-01-16-el-valle-c-d-b-colmenar-viejo-alevin-femenino"
-weight: 62020270116000090
+weight: 62020270116163090
 ---
 
 Encuentro correspondiente a la categoría Alevín (femenino) entre **EL VALLE C.D. "B"** y **COLMENAR VIEJO**.
