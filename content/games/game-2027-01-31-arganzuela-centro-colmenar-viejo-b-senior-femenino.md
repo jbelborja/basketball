@@ -1,7 +1,7 @@
 ---
 title: "ARGANZUELA CENTRO VS COLMENAR VIEJO B"
-date: 2027-01-31T11:00:00
-time: "11:00"
+date: 2027-01-31T13:15:00
+time: "13:15"
 team1: "ARGANZUELA CENTRO"
 team1_slug: "arganzuela-centro"
 team1_logo: "images/teams/rival.png"
@@ -20,7 +20,7 @@ gender: "femenino"
 league_title: "Liga Ginos Femenina - PRIMERA FASE - GRUPO IMPAR"
 uid: "game-2027-01-31-arganzuela-centro-colmenar-viejo-b-senior-femenino"
 slug: "game-2027-01-31-arganzuela-centro-colmenar-viejo-b-senior-femenino"
-weight: 12220270131110034
+weight: 12220270131131534
 ---
 
 Encuentro correspondiente a la categoría Senior (femenino) entre **ARGANZUELA CENTRO** y **COLMENAR VIEJO B**.
