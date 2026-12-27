@@ -1,10 +1,12 @@
 import React from 'react';
-import { Image, Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { Game } from '../types/basketball';
 import type { AppNavigationProp } from '../navigation/types';
-import { formatDateES, isGameFinished, resolveTeamLogo } from '../utils/basketball';
+import { formatDateES, isGameFinished } from '../utils/basketball';
 import { isClubTeamSlug } from './AppShell';
+import { TeamLogo } from './TeamLogo';
+import { useBreakpoints } from '../hooks/useBreakpoints';
 
 interface MatchCardProps {
   game: Game;
@@ -12,6 +14,8 @@ interface MatchCardProps {
 
 export function MatchCard({ game }: MatchCardProps) {
   const navigation = useNavigation<AppNavigationProp>();
+  const { isSm } = useBreakpoints();
+  const logoSize = isSm ? 56 : 40;
   const finished = isGameFinished(game);
   const homeWon =
     finished &&
@@ -41,7 +45,7 @@ export function MatchCard({ game }: MatchCardProps) {
             </Text>
           </View>
           {game.league_title ? (
-            <View className="px-2.5 py-1 rounded-full bg-slate-800/60 border border-slate-700/60 max-w-xs">
+            <View className="px-2.5 py-1 rounded-full bg-slate-800/60 border border-slate-700/60 max-w-full sm:max-w-xs">
               <Text className="text-[11px] text-slate-400" numberOfLines={1}>
                 🏆 {game.league_title}
               </Text>
@@ -81,11 +85,11 @@ export function MatchCard({ game }: MatchCardProps) {
               navigation.navigate('TeamDetail', { slug: game.home_slug });
             }
           }}
-          className="flex-1 items-center sm:flex-row sm:justify-end gap-2"
+          className="flex-1 min-w-0 items-center sm:flex-row sm:justify-end gap-1.5 sm:gap-3"
         >
-          <View className="items-center sm:items-end flex-1 order-2 sm:order-1">
+          <View className="items-center sm:items-end sm:flex-1 min-w-0 order-2 sm:order-1">
             <Text
-              className={`text-sm sm:text-lg font-bold text-center sm:text-right ${
+              className={`text-xs sm:text-lg font-bold text-center sm:text-right ${
                 homeClickable ? 'text-white' : 'text-slate-200'
               }`}
               numberOfLines={2}
@@ -96,27 +100,27 @@ export function MatchCard({ game }: MatchCardProps) {
               Local
             </Text>
           </View>
-          <Image
-            source={resolveTeamLogo(game.home_logo)}
-            className="w-11 h-11 sm:w-14 sm:h-14 rounded-full border-2 border-slate-800 order-1 sm:order-2"
-            resizeMode="cover"
+          <TeamLogo
+            logo={game.home_logo}
+            size={logoSize}
+            className="border-2 border-slate-800 order-1 sm:order-2 flex-shrink-0"
           />
         </Pressable>
 
         {/* Score / VS */}
-        <View className="px-3 py-2 bg-slate-950 rounded-2xl border border-slate-800/80 items-center min-w-[82px]">
+        <View className="px-2.5 sm:px-3 py-1.5 sm:py-2 bg-slate-950 rounded-2xl border border-slate-800/80 items-center min-w-[70px] sm:min-w-[82px]">
           {finished && game.home_score != null && game.away_score != null ? (
             <View className="flex-row items-center gap-1">
               <Text
-                className={`text-xl sm:text-3xl font-bold ${
+                className={`text-lg sm:text-3xl font-bold ${
                   homeWon ? 'text-purple-400' : 'text-white'
                 }`}
               >
                 {game.home_score}
               </Text>
-              <Text className="text-slate-600 text-lg font-bold">-</Text>
+              <Text className="text-slate-600 text-base sm:text-lg font-bold">-</Text>
               <Text
-                className={`text-xl sm:text-3xl font-bold ${
+                className={`text-lg sm:text-3xl font-bold ${
                   awayWon ? 'text-purple-400' : 'text-white'
                 }`}
               >
@@ -124,7 +128,7 @@ export function MatchCard({ game }: MatchCardProps) {
               </Text>
             </View>
           ) : (
-            <Text className="text-xl sm:text-2xl font-bold text-purple-400">VS</Text>
+            <Text className="text-lg sm:text-2xl font-bold text-purple-400">VS</Text>
           )}
         </View>
 
@@ -137,16 +141,16 @@ export function MatchCard({ game }: MatchCardProps) {
               navigation.navigate('TeamDetail', { slug: game.away_slug });
             }
           }}
-          className="flex-1 items-center sm:flex-row sm:justify-start gap-2"
+          className="flex-1 min-w-0 items-center sm:flex-row sm:justify-start gap-1.5 sm:gap-3"
         >
-          <Image
-            source={resolveTeamLogo(game.away_logo)}
-            className="w-11 h-11 sm:w-14 sm:h-14 rounded-full border-2 border-slate-800"
-            resizeMode="cover"
+          <TeamLogo
+            logo={game.away_logo}
+            size={logoSize}
+            className="border-2 border-slate-800 flex-shrink-0"
           />
-          <View className="items-center sm:items-start flex-1">
+          <View className="items-center sm:items-start sm:flex-1 min-w-0">
             <Text
-              className={`text-sm sm:text-lg font-bold text-center sm:text-left ${
+              className={`text-xs sm:text-lg font-bold text-center sm:text-left ${
                 awayClickable ? 'text-white' : 'text-slate-200'
               }`}
               numberOfLines={2}

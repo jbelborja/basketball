@@ -1,6 +1,5 @@
 import React, { useMemo, useState } from 'react';
 import {
-  Image,
   Modal,
   Pressable,
   ScrollView,
@@ -9,10 +8,11 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
-import type { AppNavigationProp, RootStackParamList } from '../navigation/types';
+import type { AppNavigationProp } from '../navigation/types';
 import { clubData, gamesData, teamSlugsSet } from '../data/basketballData';
 import { useFilter } from '../context/FilterContext';
-import { formatDateES, isGameFinished, resolveTeamLogo } from '../utils/basketball';
+import { formatDateES, isGameFinished } from '../utils/basketball';
+import { TeamLogo } from './TeamLogo';
 
 type TopRouteName = 'Home' | 'Games' | 'Classification' | 'Teams' | 'Venues';
 
@@ -78,6 +78,7 @@ export function AppShell({
                 onPress={() =>
                   navigation.navigate('GameDetail', { slug: lastFinished.slug })
                 }
+                className="flex-1 min-w-0"
               >
                 <Text className="text-xs text-slate-300 font-medium" numberOfLines={1}>
                   {lastFinished.home} {lastFinished.home_score} - {lastFinished.away_score}{' '}
@@ -114,23 +115,29 @@ export function AppShell({
           {/* Brand Logo */}
           <Pressable
             onPress={() => navigateTo('Home')}
-            className="flex-row items-center gap-3 flex-shrink-0"
+            className="flex-row items-center gap-2.5 sm:gap-3 flex-1 lg:flex-initial min-w-0"
           >
-            <View className="relative">
-              <Image
-                source={resolveTeamLogo(clubData.logo)}
-                className="w-11 h-11 rounded-full border-2 border-purple-500"
-                resizeMode="cover"
+            <View className="relative flex-shrink-0">
+              <TeamLogo
+                logo={clubData.logo}
+                size={44}
+                className="border-2 border-purple-500"
               />
               <View className="absolute -bottom-1 -right-1 bg-purple-500 px-1.5 py-0.5 rounded">
                 <Text className="text-[8px] font-extrabold text-white uppercase">CB</Text>
               </View>
             </View>
-            <View>
-              <Text className="text-base sm:text-xl font-bold uppercase tracking-wider text-white">
+            <View className="flex-1 lg:flex-initial min-w-0">
+              <Text
+                className="text-base sm:text-xl font-bold uppercase tracking-wider text-white"
+                numberOfLines={1}
+              >
                 {clubData.name}
               </Text>
-              <Text className="text-[10px] font-semibold tracking-widest uppercase text-purple-300">
+              <Text
+                className="text-[10px] font-semibold tracking-widest uppercase text-purple-300"
+                numberOfLines={1}
+              >
                 #ColmeWin · Pasión por el baloncesto
               </Text>
             </View>
@@ -245,11 +252,7 @@ export function AppShell({
         <View className="bg-slate-950 border-t border-slate-800 mt-12 px-4 sm:px-6 lg:px-8 py-8">
           <View className="max-w-7xl w-full self-center flex-col sm:flex-row items-center justify-between gap-4">
             <View className="flex-row items-center gap-3">
-              <Image
-                source={resolveTeamLogo(clubData.logo)}
-                className="w-8 h-8 rounded-full"
-                resizeMode="cover"
-              />
+              <TeamLogo logo={clubData.logo} size={32} />
               <View>
                 <Text className="text-sm font-bold text-white uppercase">
                   {clubData.name}

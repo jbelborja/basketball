@@ -1,11 +1,12 @@
 import React, { useMemo } from 'react';
-import { Image, Pressable, ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { AppShell, isClubTeamSlug } from '../components/AppShell';
+import { TeamLogo } from '../components/TeamLogo';
 import { useFilter } from '../context/FilterContext';
 import { classificationData, clubData } from '../data/basketballData';
 import type { AppNavigationProp } from '../navigation/types';
-import { matchesCategoryGender, resolveTeamLogo } from '../utils/basketball';
+import { matchesCategoryGender } from '../utils/basketball';
 
 export function ClassificationScreen() {
   const navigation = useNavigation<AppNavigationProp>();
@@ -75,7 +76,11 @@ export function ClassificationScreen() {
                   </View>
 
                   {/* Table */}
-                  <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+                  <ScrollView
+                    horizontal
+                    showsHorizontalScrollIndicator={false}
+                    contentContainerStyle={{ flexGrow: 1 }}
+                  >
                     <View className="min-w-[680px] w-full">
                       <View className="flex-row items-center bg-slate-950 px-4 py-3 border-b border-slate-800">
                         <Text className="w-12 text-center text-xs font-semibold text-slate-400 uppercase">
@@ -155,10 +160,10 @@ export function ClassificationScreen() {
                                 }
                                 className="flex-1 min-w-[220px] flex-row items-center gap-3 pr-2"
                               >
-                                <Image
-                                  source={resolveTeamLogo(row.logo)}
-                                  className="w-8 h-8 rounded-full border border-slate-800"
-                                  resizeMode="cover"
+                                <TeamLogo
+                                  logo={row.logo}
+                                  size={32}
+                                  className="border border-slate-800"
                                 />
                                 <View className="flex-1">
                                   <Text

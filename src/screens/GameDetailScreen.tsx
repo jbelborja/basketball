@@ -1,20 +1,23 @@
 import React from 'react';
-import { Image, Linking, Pressable, Text, View } from 'react-native';
+import { Linking, Pressable, Text, View } from 'react-native';
 import { useNavigation, useRoute } from '@react-navigation/native';
 import type { RouteProp } from '@react-navigation/native';
 import { AppShell, isClubTeamSlug } from '../components/AppShell';
+import { TeamLogo } from '../components/TeamLogo';
 import { getGameBySlug } from '../data/basketballData';
+import { useBreakpoints } from '../hooks/useBreakpoints';
 import type { AppNavigationProp, RootStackParamList } from '../navigation/types';
 import {
   buildGoogleCalendarUrl,
   formatDateES,
   isGameFinished,
-  resolveTeamLogo,
 } from '../utils/basketball';
 
 export function GameDetailScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'GameDetail'>>();
   const navigation = useNavigation<AppNavigationProp>();
+  const { isSm } = useBreakpoints();
+  const logoSize = isSm ? 96 : 56;
   const game = getGameBySlug(route.params.slug);
 
   if (!game) {
@@ -93,58 +96,58 @@ export function GameDetailScreen() {
           </View>
 
           {/* Teams & Big Score */}
-          <View className="p-6 sm:p-10 flex-row items-center justify-between gap-4">
+          <View className="p-4 sm:p-10 flex-row items-center justify-between gap-2 sm:gap-4">
             <Pressable
               disabled={!homeClickable}
               onPress={() => navigation.navigate('TeamDetail', { slug: game.home_slug })}
-              className="flex-1 items-center gap-2"
+              className="flex-1 min-w-0 items-center gap-2"
             >
-              <Image
-                source={resolveTeamLogo(game.home_logo)}
-                className="w-20 h-20 sm:w-24 sm:h-24 rounded-full border-4 border-slate-800"
-                resizeMode="cover"
+              <TeamLogo
+                logo={game.home_logo}
+                size={logoSize}
+                className="border-4 border-slate-800"
               />
-              <Text className="text-lg sm:text-2xl text-white font-bold text-center">
+              <Text className="text-sm sm:text-2xl text-white font-bold text-center" numberOfLines={2}>
                 {game.home}
               </Text>
-              <Text className="text-xs text-slate-400 uppercase font-bold">
+              <Text className="text-[10px] sm:text-xs text-slate-400 uppercase font-bold">
                 Equipo Local
               </Text>
             </Pressable>
 
-            <View className="items-center px-3">
+            <View className="items-center px-1 sm:px-3">
               {finished && hasScore ? (
                 <View className="items-center gap-2">
-                  <View className="flex-row items-center gap-2">
+                  <View className="flex-row items-center gap-1.5 sm:gap-2">
                     <Text
-                      className={`text-4xl sm:text-5xl font-bold ${
+                      className={`text-2xl sm:text-5xl font-bold ${
                         homeWon ? 'text-purple-400' : 'text-white'
                       }`}
                     >
                       {game.home_score}
                     </Text>
-                    <Text className="text-2xl text-slate-600 font-bold">-</Text>
+                    <Text className="text-lg sm:text-2xl text-slate-600 font-bold">-</Text>
                     <Text
-                      className={`text-4xl sm:text-5xl font-bold ${
+                      className={`text-2xl sm:text-5xl font-bold ${
                         awayWon ? 'text-purple-400' : 'text-white'
                       }`}
                     >
                       {game.away_score}
                     </Text>
                   </View>
-                  <View className="bg-slate-900 px-3 py-1 rounded-full border border-slate-800">
-                    <Text className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">
+                  <View className="bg-slate-900 px-2.5 sm:px-3 py-1 rounded-full border border-slate-800">
+                    <Text className="text-[9px] sm:text-[10px] uppercase tracking-widest text-slate-400 font-bold">
                       Marcador Oficial
                     </Text>
                   </View>
                 </View>
               ) : (
                 <View className="items-center gap-1">
-                  <Text className="text-4xl sm:text-5xl font-bold text-purple-400">
+                  <Text className="text-2xl sm:text-5xl font-bold text-purple-400">
                     VS
                   </Text>
                   {game.time ? (
-                    <Text className="text-xs uppercase font-bold text-slate-400">
+                    <Text className="text-[10px] sm:text-xs uppercase font-bold text-slate-400">
                       Hora: {game.time}
                     </Text>
                   ) : null}
@@ -155,17 +158,17 @@ export function GameDetailScreen() {
             <Pressable
               disabled={!awayClickable}
               onPress={() => navigation.navigate('TeamDetail', { slug: game.away_slug })}
-              className="flex-1 items-center gap-2"
+              className="flex-1 min-w-0 items-center gap-2"
             >
-              <Image
-                source={resolveTeamLogo(game.away_logo)}
-                className="w-20 h-20 sm:w-24 sm:h-24 rounded-full border-4 border-slate-800"
-                resizeMode="cover"
+              <TeamLogo
+                logo={game.away_logo}
+                size={logoSize}
+                className="border-4 border-slate-800"
               />
-              <Text className="text-lg sm:text-2xl text-white font-bold text-center">
+              <Text className="text-sm sm:text-2xl text-white font-bold text-center" numberOfLines={2}>
                 {game.away}
               </Text>
-              <Text className="text-xs text-slate-400 uppercase font-bold">
+              <Text className="text-[10px] sm:text-xs text-slate-400 uppercase font-bold">
                 Equipo Visitante
               </Text>
             </Pressable>
@@ -207,7 +210,7 @@ export function GameDetailScreen() {
                 {['1Q', '2Q', '3Q', '4Q', 'FIN'].map((h) => (
                   <Text
                     key={h}
-                    className="w-10 text-center text-xs font-bold text-slate-400"
+                    className="w-8 sm:w-10 text-center text-xs font-bold text-slate-400"
                   >
                     {h}
                   </Text>
@@ -215,29 +218,29 @@ export function GameDetailScreen() {
               </View>
 
               <View className="flex-row items-center py-2.5 border-b border-slate-800/60">
-                <Text className="flex-1 text-sm font-bold text-white" numberOfLines={1}>
+                <Text className="flex-1 text-xs sm:text-sm font-bold text-white pr-2" numberOfLines={1}>
                   {game.home}
                 </Text>
                 {game.quarters.home.slice(0, 4).map((pts, idx) => (
-                  <Text key={idx} className="w-10 text-center text-sm text-slate-300">
+                  <Text key={idx} className="w-8 sm:w-10 text-center text-xs sm:text-sm text-slate-300">
                     {pts}
                   </Text>
                 ))}
-                <Text className="w-10 text-center text-base font-bold text-purple-400">
+                <Text className="w-8 sm:w-10 text-center text-sm sm:text-base font-bold text-purple-400">
                   {game.home_score ?? '-'}
                 </Text>
               </View>
 
               <View className="flex-row items-center py-2.5">
-                <Text className="flex-1 text-sm font-semibold text-slate-300" numberOfLines={1}>
+                <Text className="flex-1 text-xs sm:text-sm font-semibold text-slate-300 pr-2" numberOfLines={1}>
                   {game.away}
                 </Text>
                 {game.quarters.away.slice(0, 4).map((pts, idx) => (
-                  <Text key={idx} className="w-10 text-center text-sm text-slate-400">
+                  <Text key={idx} className="w-8 sm:w-10 text-center text-xs sm:text-sm text-slate-400">
                     {pts}
                   </Text>
                 ))}
-                <Text className="w-10 text-center text-base font-bold text-slate-200">
+                <Text className="w-8 sm:w-10 text-center text-sm sm:text-base font-bold text-slate-200">
                   {game.away_score ?? '-'}
                 </Text>
               </View>

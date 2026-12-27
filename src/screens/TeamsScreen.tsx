@@ -1,14 +1,14 @@
 import React, { useMemo } from 'react';
-import { Image, Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { AppShell } from '../components/AppShell';
+import { TeamLogo } from '../components/TeamLogo';
 import { useFilter } from '../context/FilterContext';
 import { gamesData, teamsData } from '../data/basketballData';
 import type { AppNavigationProp } from '../navigation/types';
 import {
   computeTeamRecord,
   matchesCategoryGender,
-  resolveTeamLogo,
 } from '../utils/basketball';
 
 export function TeamsScreen() {
@@ -50,15 +50,15 @@ export function TeamsScreen() {
                 <Pressable
                   key={team.slug}
                   onPress={() => navigation.navigate('TeamDetail', { slug: team.slug })}
-                  className="w-full md:w-[48%] lg:w-[31.5%] bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden justify-between"
+                  className="w-full md:w-[48%] lg:w-[31%] bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden justify-between"
                 >
                   <View>
                     {/* Crest Header */}
                     <View className="bg-slate-950 p-7 items-center border-b border-slate-800/80 relative">
-                      <Image
-                        source={resolveTeamLogo(team.logo)}
-                        className="w-28 h-28 rounded-full border-4 border-slate-800"
-                        resizeMode="cover"
+                      <TeamLogo
+                        logo={team.logo}
+                        size={112}
+                        className="border-4 border-slate-800"
                       />
                       <View className="absolute top-4 right-4 px-3 py-1 rounded-full bg-slate-900 border border-slate-800">
                         <Text className="text-xs font-bold uppercase text-purple-400">

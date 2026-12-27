@@ -1,8 +1,10 @@
 import React, { useMemo } from 'react';
-import { Image, Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { AppShell, isClubTeamSlug } from '../components/AppShell';
+import { TeamLogo } from '../components/TeamLogo';
 import { useFilter } from '../context/FilterContext';
+import { useBreakpoints } from '../hooks/useBreakpoints';
 import {
   classificationData,
   clubData,
@@ -14,12 +16,12 @@ import {
   formatDateES,
   isGameFinished,
   matchesCategoryGender,
-  resolveTeamLogo,
 } from '../utils/basketball';
 
 export function HomeScreen() {
   const navigation = useNavigation<AppNavigationProp>();
   const { selectedCategoryGender } = useFilter();
+  const { isSm } = useBreakpoints();
 
   const filteredGames = useMemo(
     () => gamesData.filter((g) => matchesCategoryGender(g, selectedCategoryGender)),
@@ -52,10 +54,10 @@ export function HomeScreen() {
     <AppShell activeRoute="Home">
       <View className="gap-10">
         {/* HERO SECTION */}
-        <View className="rounded-3xl bg-slate-950 border border-slate-800 p-6 sm:p-10 gap-8">
-          <View className="flex-col lg:flex-row gap-8 items-stretch">
+        <View className="rounded-3xl bg-slate-950 border border-slate-800 p-5 sm:p-10 gap-6 sm:gap-8">
+          <View className="flex-col lg:flex-row gap-6 sm:gap-8 items-stretch">
             {/* Left Hero Text */}
-            <View className="flex-1 gap-5 justify-center">
+            <View className="flex-1 gap-4 sm:gap-5 justify-center">
               <View className="self-start flex-row items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30">
                 <View className="w-2 h-2 rounded-full bg-purple-500" />
                 <Text className="text-purple-400 text-xs font-bold uppercase tracking-widest">
@@ -63,9 +65,9 @@ export function HomeScreen() {
                 </Text>
               </View>
 
-              <Text className="text-4xl sm:text-6xl font-bold uppercase tracking-tight text-white">
+              <Text className="text-3xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-tight text-white">
                 Pasión, Garra{' '}
-                <Text className="text-purple-400">#ColmeWin</Text>
+                <Text className="text-amber-400">#ColmeWin</Text>
               </Text>
 
               <Text className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
@@ -106,18 +108,18 @@ export function HomeScreen() {
                   </Text>
                 </View>
 
-                <View className="flex-row items-center justify-between gap-3 py-2">
+                <View className="flex-row items-center justify-between gap-2 sm:gap-3 py-2">
                   <Pressable
                     disabled={!isClubTeamSlug(featuredUpcoming.home_slug)}
                     onPress={() =>
                       navigation.navigate('TeamDetail', { slug: featuredUpcoming.home_slug })
                     }
-                    className="flex-1 items-center gap-1.5"
+                    className="flex-1 min-w-0 items-center gap-1.5"
                   >
-                    <Image
-                      source={resolveTeamLogo(featuredUpcoming.home_logo)}
-                      className="w-14 h-14 rounded-full border-2 border-slate-700"
-                      resizeMode="cover"
+                    <TeamLogo
+                      logo={featuredUpcoming.home_logo}
+                      size={isSm ? 56 : 44}
+                      className="border-2 border-slate-700"
                     />
                     <Text
                       className="font-bold text-white text-xs text-center"
@@ -128,9 +130,9 @@ export function HomeScreen() {
                     <Text className="text-[10px] text-slate-400">Local</Text>
                   </Pressable>
 
-                  <View className="items-center px-2">
+                  <View className="items-center px-1 sm:px-2">
                     <View className="bg-purple-500/10 px-3 py-1 rounded-xl border border-purple-500/20">
-                      <Text className="text-xl font-bold text-purple-400">VS</Text>
+                      <Text className="text-lg sm:text-xl font-bold text-purple-400">VS</Text>
                     </View>
                     <Text className="text-[10px] text-slate-400 font-semibold mt-2 text-center">
                       {formatDateES(featuredUpcoming.date)}
@@ -143,12 +145,12 @@ export function HomeScreen() {
                     onPress={() =>
                       navigation.navigate('TeamDetail', { slug: featuredUpcoming.away_slug })
                     }
-                    className="flex-1 items-center gap-1.5"
+                    className="flex-1 min-w-0 items-center gap-1.5"
                   >
-                    <Image
-                      source={resolveTeamLogo(featuredUpcoming.away_logo)}
-                      className="w-14 h-14 rounded-full border-2 border-slate-700"
-                      resizeMode="cover"
+                    <TeamLogo
+                      logo={featuredUpcoming.away_logo}
+                      size={isSm ? 56 : 44}
+                      className="border-2 border-slate-700"
                     />
                     <Text
                       className="font-bold text-white text-xs text-center"
@@ -217,24 +219,24 @@ export function HomeScreen() {
                 </View>
               </View>
 
-              <View className="bg-slate-950/70 rounded-2xl p-5 border border-slate-800/80">
-                <View className="flex-row items-center justify-between gap-3">
-                  <View className="flex-1 items-center gap-2">
-                    <Image
-                      source={resolveTeamLogo(lastFinished.home_logo)}
-                      className="w-12 h-12 rounded-full border-2 border-purple-500"
-                      resizeMode="cover"
+              <View className="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/80">
+                <View className="flex-row items-center justify-between gap-2 sm:gap-3">
+                  <View className="flex-1 min-w-0 items-center gap-2">
+                    <TeamLogo
+                      logo={lastFinished.home_logo}
+                      size={isSm ? 48 : 40}
+                      className="border-2 border-purple-500"
                     />
-                    <Text className="text-sm font-bold text-white text-center" numberOfLines={2}>
+                    <Text className="text-xs sm:text-sm font-bold text-white text-center" numberOfLines={2}>
                       {lastFinished.home}
                     </Text>
                     <Text className="text-[10px] text-slate-400">Local</Text>
                   </View>
 
-                  <View className="items-center px-3">
+                  <View className="items-center px-2 sm:px-3">
                     {lastFinished.home_score != null && lastFinished.away_score != null ? (
                       <>
-                        <Text className="text-3xl font-bold text-white">
+                        <Text className="text-2xl sm:text-3xl font-bold text-white">
                           {lastFinished.home_score} - {lastFinished.away_score}
                         </Text>
                         <Text className="text-[10px] uppercase font-bold tracking-wider text-slate-400 mt-1">
@@ -243,7 +245,7 @@ export function HomeScreen() {
                       </>
                     ) : (
                       <>
-                        <Text className="text-2xl font-bold text-purple-400">VS</Text>
+                        <Text className="text-xl sm:text-2xl font-bold text-purple-400">VS</Text>
                         <Text className="text-[10px] text-slate-400 mt-1">
                           {formatDateES(lastFinished.date)}
                         </Text>
@@ -251,13 +253,13 @@ export function HomeScreen() {
                     )}
                   </View>
 
-                  <View className="flex-1 items-center gap-2">
-                    <Image
-                      source={resolveTeamLogo(lastFinished.away_logo)}
-                      className="w-12 h-12 rounded-full border-2 border-slate-700"
-                      resizeMode="cover"
+                  <View className="flex-1 min-w-0 items-center gap-2">
+                    <TeamLogo
+                      logo={lastFinished.away_logo}
+                      size={isSm ? 48 : 40}
+                      className="border-2 border-slate-700"
                     />
-                    <Text className="text-sm font-bold text-white text-center" numberOfLines={2}>
+                    <Text className="text-xs sm:text-sm font-bold text-white text-center" numberOfLines={2}>
                       {lastFinished.away}
                     </Text>
                     <Text className="text-[10px] text-slate-400">Visitante</Text>
@@ -318,11 +320,7 @@ export function HomeScreen() {
                           {row.position}
                         </Text>
                       </View>
-                      <Image
-                        source={resolveTeamLogo(row.logo)}
-                        className="w-8 h-8 rounded-full"
-                        resizeMode="cover"
-                      />
+                      <TeamLogo logo={row.logo} size={32} />
                       <View className="flex-1">
                         <Text className="text-xs font-bold text-white" numberOfLines={1}>
                           {row.team}
@@ -375,13 +373,13 @@ export function HomeScreen() {
               <Pressable
                 key={team.slug}
                 onPress={() => navigation.navigate('TeamDetail', { slug: team.slug })}
-                className="w-full md:w-[48%] lg:w-[31.5%] bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden"
+                className="w-full md:w-[48%] lg:w-[31%] bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden"
               >
                 <View className="bg-slate-950 p-5 items-center border-b border-slate-800 relative">
-                  <Image
-                    source={resolveTeamLogo(team.logo)}
-                    className="w-20 h-20 rounded-full border-2 border-slate-800"
-                    resizeMode="cover"
+                  <TeamLogo
+                    logo={team.logo}
+                    size={80}
+                    className="border-2 border-slate-800"
                   />
                   <View className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700">
                     <Text className="text-[10px] font-bold uppercase text-purple-400">

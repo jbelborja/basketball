@@ -1,22 +1,24 @@
 import React, { useMemo } from 'react';
-import { Image, Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useNavigation, useRoute } from '@react-navigation/native';
 import type { RouteProp } from '@react-navigation/native';
 import { AppShell } from '../components/AppShell';
 import { MatchCard } from '../components/MatchCard';
+import { TeamLogo } from '../components/TeamLogo';
 import { clubData, gamesData, getTeamBySlug } from '../data/basketballData';
+import { useBreakpoints } from '../hooks/useBreakpoints';
 import type { AppNavigationProp, RootStackParamList } from '../navigation/types';
 import {
   computeTeamRecord,
   computeTeamStreak,
   formatDateES,
   isGameFinished,
-  resolveTeamLogo,
 } from '../utils/basketball';
 
 export function TeamDetailScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'TeamDetail'>>();
   const navigation = useNavigation<AppNavigationProp>();
+  const { isSm } = useBreakpoints();
   const team = getTeamBySlug(route.params.slug);
 
   const teamGames = useMemo(() => {
@@ -52,10 +54,10 @@ export function TeamDetailScreen() {
         <View className="rounded-3xl bg-slate-950 border border-slate-800 p-6 sm:p-10">
           <View className="flex-col md:flex-row items-center md:items-start gap-6">
             <View className="relative items-center">
-              <Image
-                source={resolveTeamLogo(team.logo)}
-                className="w-28 h-28 sm:w-36 sm:h-36 rounded-full border-4 border-purple-500/80"
-                resizeMode="cover"
+              <TeamLogo
+                logo={team.logo}
+                size={isSm ? 144 : 112}
+                className="border-4 border-purple-500/80"
               />
               <View className="mt-2 bg-purple-600 px-3 py-1 rounded-full">
                 <Text className="text-white text-xs font-bold">
@@ -85,7 +87,7 @@ export function TeamDetailScreen() {
                 ) : null}
               </View>
 
-              <Text className="text-3xl sm:text-5xl text-white font-bold uppercase text-center md:text-left">
+              <Text className="text-2xl sm:text-5xl text-white font-bold uppercase text-center md:text-left">
                 {team.name}
               </Text>
 

@@ -88,7 +88,7 @@ export function GamesScreen() {
                   <Pressable
                     key={pill.id}
                     onPress={() => setStatusFilter(pill.id)}
-                    className={`px-4 py-2 rounded-xl ${
+                    className={`px-3 sm:px-4 py-2 rounded-xl ${
                       active ? 'bg-purple-600' : 'bg-transparent'
                     }`}
                   >
@@ -107,7 +107,7 @@ export function GamesScreen() {
             {/* League Selector */}
             <Pressable
               onPress={() => setLeagueModalOpen(true)}
-              className="bg-slate-950 border border-slate-700/70 rounded-xl px-4 py-2.5 max-w-xs"
+              className="bg-slate-950 border border-slate-700/70 rounded-xl px-4 py-2.5 w-full sm:w-auto sm:max-w-xs"
             >
               <Text className="text-xs font-semibold text-slate-200" numberOfLines={1}>
                 🏆 {selectedLeague === 'all' ? 'Todas las Ligas' : selectedLeague} ▼

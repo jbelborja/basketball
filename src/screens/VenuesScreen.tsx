@@ -55,7 +55,7 @@ export function VenuesScreen() {
           {filteredVenues.map((venue) => (
             <View
               key={venue.slug}
-              className="w-full md:w-[48%] lg:w-[31.5%] bg-slate-900 border border-slate-800 rounded-3xl p-5 justify-between gap-4"
+              className="w-full md:w-[48%] lg:w-[31%] bg-slate-900 border border-slate-800 rounded-3xl p-5 justify-between gap-4"
             >
               <View className="gap-3">
                 <View className="flex-row items-start justify-between gap-2 border-b border-slate-800/80 pb-3">

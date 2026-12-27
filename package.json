@@ -4,6 +4,8 @@
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
+    "build:css": "tailwindcss -i themes/my-basketball-theme/assets/css/style.css -o static/css/main.css --minify",
+    "watch:css": "npm run build:css -- --watch",
     "start": "expo start",
     "web": "expo start --web",
     "build:web": "expo export --platform web --output-dir dist",

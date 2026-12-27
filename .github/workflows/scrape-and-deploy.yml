@@ -55,10 +55,20 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
-      - name: Instalar dependencias y compilar Expo Web
+      - name: Compilar estilos CSS
         run: |
           npm ci
-          npm run build:web
+          npm run build:css
+
+      - name: Configurar Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.171.0'
+          extended: true
+
+      - name: Compilar sitio web con Hugo
+        run: |
+          hugo --minify
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v6
@@ -66,7 +76,7 @@ jobs:
       - name: Subir artefacto de GitHub Pages
         uses: actions/upload-pages-artifact@v5
         with:
-          path: './dist'
+          path: './public'
 
   deploy:
     needs: scrape-and-build
