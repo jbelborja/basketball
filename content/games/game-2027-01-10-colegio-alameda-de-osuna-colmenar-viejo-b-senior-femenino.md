@@ -1,7 +1,7 @@
 ---
 title: "COLEGIO ALAMEDA DE OSUNA VS COLMENAR VIEJO B"
-date: 2027-04-04T00:00:00
-time: ""
+date: 2027-01-10T20:00:00
+time: "20:00"
 team1: "COLEGIO ALAMEDA DE OSUNA"
 team1_slug: "colegio-alameda-de-osuna"
 team1_logo: "images/teams/rival.png"
@@ -18,9 +18,9 @@ venue_address: "PABELLON COLEGIO CALLE LA RIOJA, 1, Madrid"
 category: "Senior"
 gender: "femenino"
 league_title: "Liga Ginos Femenina - PRIMERA FASE - GRUPO IMPAR"
-uid: "game-2027-04-04-colegio-alameda-de-osuna-colmenar-viejo-b-senior-femenino"
-slug: "game-2027-04-04-colegio-alameda-de-osuna-colmenar-viejo-b-senior-femenino"
-weight: 12220270404000009
+uid: "game-2027-01-10-colegio-alameda-de-osuna-colmenar-viejo-b-senior-femenino"
+slug: "game-2027-01-10-colegio-alameda-de-osuna-colmenar-viejo-b-senior-femenino"
+weight: 12220270110200026
 ---
 
 Encuentro correspondiente a la categoría Senior (femenino) entre **COLEGIO ALAMEDA DE OSUNA** y **COLMENAR VIEJO B**.

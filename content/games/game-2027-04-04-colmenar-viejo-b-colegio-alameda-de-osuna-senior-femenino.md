@@ -1,6 +1,6 @@
 ---
 title: "COLMENAR VIEJO B VS COLEGIO ALAMEDA DE OSUNA"
-date: 2027-01-10T00:00:00
+date: 2027-04-04T00:00:00
 time: ""
 team1: "COLMENAR VIEJO B"
 team1_slug: "colmenar-viejo-b-senior-femenino"
@@ -18,9 +18,9 @@ venue_address: "CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar V
 category: "Senior"
 gender: "femenino"
 league_title: "Liga Ginos Femenina - PRIMERA FASE - GRUPO IMPAR"
-uid: "game-2027-01-10-colmenar-viejo-b-colegio-alameda-de-osuna-senior-femenino"
-slug: "game-2027-01-10-colmenar-viejo-b-colegio-alameda-de-osuna-senior-femenino"
-weight: 12220270110000043
+uid: "game-2027-04-04-colmenar-viejo-b-colegio-alameda-de-osuna-senior-femenino"
+slug: "game-2027-04-04-colmenar-viejo-b-colegio-alameda-de-osuna-senior-femenino"
+weight: 12220270404000067
 ---
 
 Encuentro correspondiente a la categoría Senior (femenino) entre **COLMENAR VIEJO B** y **COLEGIO ALAMEDA DE OSUNA**.

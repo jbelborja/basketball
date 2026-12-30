@@ -6,7 +6,7 @@
     "raw_venue": "JUAN ANTONIO SAMARANCH, CDAD. DPTVA. (PISTA CENTRAL) AVDA. JUAN PABLO II, 13, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=JUAN%20ANTONIO%20SAMARANCH%2C%20CDAD.%20DPTVA.%20%28PISTA%20CENTRAL%29%20AVDA.%20JUAN%20PABLO%20II%2C%2013%2C%20Colmenar%20Viejo",
-    "matches_count": 202
+    "matches_count": 200
   },
   {
     "slug": "lorenzo-rico-pabellon-huertas-55-colmenar-viejo",
@@ -15,7 +15,7 @@
     "raw_venue": "LORENZO RICO, PABELLON HUERTAS, 55, Colmenar Viejo",
     "maps_embed": "https://maps.google.com/maps?q=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=LORENZO%20RICO%2C%20PABELLON%20HUERTAS%2C%2055%2C%20Colmenar%20Viejo",
-    "matches_count": 22
+    "matches_count": 24
   },
   {
     "slug": "liceo-frances-pabellon-colegio-avda-de-los-madronos-frente-n-42-madrid",
@@ -51,6 +51,15 @@
     "raw_venue": "MEJORADA, PABELLON MPAL. JOAN MIRO, S/N, Mejorada del Campo",
     "maps_embed": "https://maps.google.com/maps?q=MEJORADA%2C%20PABELLON%20MPAL.%20JOAN%20MIRO%2C%20S/N%2C%20Mejorada%20del%20Campo&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=MEJORADA%2C%20PABELLON%20MPAL.%20JOAN%20MIRO%2C%20S/N%2C%20Mejorada%20del%20Campo",
+    "matches_count": 4
+  },
+  {
+    "slug": "salesianos-carabanchel-pabellon-colegio-ronda-don-bosco-3-madrid",
+    "title": "SALESIANOS CARABANCHEL",
+    "address": "PABELLON COLEGIO RONDA DON BOSCO, 3, Madrid",
+    "raw_venue": "SALESIANOS CARABANCHEL, PABELLON COLEGIO RONDA DON BOSCO, 3, Madrid",
+    "maps_embed": "https://maps.google.com/maps?q=SALESIANOS%20CARABANCHEL%2C%20PABELLON%20COLEGIO%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "maps_direct": "https://www.google.com/maps/search/?api=1&query=SALESIANOS%20CARABANCHEL%2C%20PABELLON%20COLEGIO%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid",
     "matches_count": 4
   },
   {
@@ -123,15 +132,6 @@
     "raw_venue": "PACO HERNANDEZ, PABELLON VALDELINARES, 7, Aravaca",
     "maps_embed": "https://maps.google.com/maps?q=PACO%20HERNANDEZ%2C%20PABELLON%20VALDELINARES%2C%207%2C%20Aravaca&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=PACO%20HERNANDEZ%2C%20PABELLON%20VALDELINARES%2C%207%2C%20Aravaca",
-    "matches_count": 3
-  },
-  {
-    "slug": "salesianos-carabanchel-pabellon-colegio-ronda-don-bosco-3-madrid",
-    "title": "SALESIANOS CARABANCHEL",
-    "address": "PABELLON COLEGIO RONDA DON BOSCO, 3, Madrid",
-    "raw_venue": "SALESIANOS CARABANCHEL, PABELLON COLEGIO RONDA DON BOSCO, 3, Madrid",
-    "maps_embed": "https://maps.google.com/maps?q=SALESIANOS%20CARABANCHEL%2C%20PABELLON%20COLEGIO%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=SALESIANOS%20CARABANCHEL%2C%20PABELLON%20COLEGIO%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid",
     "matches_count": 3
   },
   {
@@ -1113,15 +1113,6 @@
     "raw_venue": "SAGRADA FAMILIA JORGE JUAN, COLEGIO CALLE JORGE JUAN, 165, Madrid",
     "maps_embed": "https://maps.google.com/maps?q=SAGRADA%20FAMILIA%20JORGE%20JUAN%2C%20COLEGIO%20CALLE%20JORGE%20JUAN%2C%20165%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
     "maps_direct": "https://www.google.com/maps/search/?api=1&query=SAGRADA%20FAMILIA%20JORGE%20JUAN%2C%20COLEGIO%20CALLE%20JORGE%20JUAN%2C%20165%2C%20Madrid",
-    "matches_count": 1
-  },
-  {
-    "slug": "salesianos-carabanchel-semicubierta-ronda-don-bosco-3-madrid",
-    "title": "SALESIANOS CARABANCHEL",
-    "address": "SEMICUBIERTA RONDA DON BOSCO, 3, Madrid",
-    "raw_venue": "SALESIANOS CARABANCHEL, SEMICUBIERTA RONDA DON BOSCO, 3, Madrid",
-    "maps_embed": "https://maps.google.com/maps?q=SALESIANOS%20CARABANCHEL%2C%20SEMICUBIERTA%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "maps_direct": "https://www.google.com/maps/search/?api=1&query=SALESIANOS%20CARABANCHEL%2C%20SEMICUBIERTA%20RONDA%20DON%20BOSCO%2C%203%2C%20Madrid",
     "matches_count": 1
   },
   {
